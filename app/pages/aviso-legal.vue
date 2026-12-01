@@ -17,7 +17,7 @@ useSeoMeta({
     </header>
 
     <section aria-labelledby="titular">
-      <h2 id="titular">Titular del sitio</h2>
+      <h2 id="titular">Titular del sitio y de la app</h2>
       <p>{{ LEGAL.owner }}.</p>
       <p>
         Nombre de dominio: <strong>{{ LEGAL.domain }}</strong>
@@ -25,7 +25,8 @@ useSeoMeta({
       <LegalContact />
       <p>
         Contrarreloj es un juego de preguntas gratuito, sin publicidad y sin ánimo comercial. Para
-        saber cómo tratamos tus datos y qué guardamos en tu navegador, consulta la
+        saber cómo tratamos tus datos y qué guardamos en tu navegador o en tu dispositivo, consulta
+        la
         <NuxtLink to="/cookies">política de cookies y privacidad</NuxtLink>.
       </p>
     </section>
@@ -44,18 +45,19 @@ useSeoMeta({
       </p>
       <p>
         Los componentes de terceros, como Nuxt, Vue o Firebase, conservan sus propias licencias. Los
-        nombres y marcas de terceros que aparezcan, como Google, pertenecen a sus respectivos
-        titulares.
+        nombres y marcas de terceros que aparezcan, como Google o Apple, pertenecen a sus
+        respectivos titulares.
       </p>
     </section>
 
     <section aria-labelledby="uso">
       <h2 id="uso">Condiciones de uso</h2>
       <p>
-        Puedes jugar gratis y sin registro. El modo competitivo requiere iniciar sesión con Google y
-        publica tu nombre, tu foto y tu puntuación en el ranking; es solo para mayores de 14 años.
-        Te pedimos que no uses el sitio para falsear el ranking, sobrecargar el servicio o intentar
-        acceder a lo que no es público.
+        Puedes jugar gratis y sin registro, en la web y en la app para iPhone y iPad. El modo
+        competitivo requiere iniciar sesión con Google o, en la app, con Apple, y publica tu nombre,
+        tu foto y tu puntuación en el ranking; es solo para mayores de 14 años. Te pedimos que no
+        uses el sitio para falsear el ranking, sobrecargar el servicio o intentar acceder a lo que
+        no es público.
       </p>
       <p>
         Las preguntas se revisan con cuidado, pero pueden contener errores o quedarse desfasadas. El
