@@ -5,7 +5,7 @@ import { LEGAL } from '~/content/legal'
 useHead({ title: 'Cookies y privacidad', meta: [{ name: 'robots', content: 'noindex, follow' }] })
 useSeoMeta({
   description:
-    'Qué cookies y almacenamiento local usa Contrarreloj, qué datos se publican en el ranking y cómo cambiar tu elección.',
+    'Qué cookies y almacenamiento local usan la web y la app de Contrarreloj, qué datos se publican en el ranking, cómo eliminar tu cuenta y cómo cambiar tu elección.',
 })
 
 const consent = useConsent()
@@ -55,6 +55,53 @@ const storage = [
     duration: '2 años',
   },
 ]
+
+// What the iPhone and iPad app keeps on the device (the app's own privacy screen says the same).
+const appStorage = [
+  {
+    name: 'Sesión de Firebase Authentication (llavero del dispositivo)',
+    purpose: 'Mantener tu sesión iniciada con Apple o con Google.',
+    kind: 'Técnico, imprescindible',
+    duration: 'Hasta que cierres sesión o elimines tu cuenta',
+  },
+  {
+    name: 'contrarreloj.consent',
+    purpose: 'Recordar si aceptaste o rechazaste la analítica.',
+    kind: 'Técnico, imprescindible',
+    duration: '24 meses',
+  },
+  {
+    name: 'contrarreloj.muted',
+    purpose: 'Recordar que has silenciado el sonido.',
+    kind: 'Preferencia que tú eliges',
+    duration: 'Hasta que lo cambies',
+  },
+  {
+    name: 'Copia de las preguntas',
+    purpose: 'Guardarlas un día para no volver a descargarlas en cada partida.',
+    kind: 'Técnico, imprescindible',
+    duration: '24 horas',
+  },
+  {
+    name: 'contrarreloj.seen.v1',
+    purpose:
+      'Recordar qué preguntas has visto en este dispositivo para repetirlas lo menos posible. Guarda solo los identificadores de las preguntas y cuántas veces se han mostrado; no se envía a ningún sitio.',
+    kind: 'Funcional, solo en tu dispositivo',
+    duration: 'Hasta que desinstales la app',
+  },
+  {
+    name: 'contrarreloj.hiddenPlayers',
+    purpose: 'Los jugadores del ranking que has decidido ocultar. No se envía a ningún sitio.',
+    kind: 'Preferencia que tú eliges',
+    duration: 'Hasta que los vuelvas a mostrar o desinstales la app',
+  },
+  {
+    name: 'Identificador de Firebase Analytics',
+    purpose: 'Distinguir instalaciones y medir el uso del juego de forma estadística.',
+    kind: 'Analítica, solo si aceptas',
+    duration: 'Hasta que rechaces la analítica o desinstales la app',
+  },
+]
 </script>
 
 <template>
@@ -64,6 +111,15 @@ const storage = [
       <p class="policy__meta">Última actualización: {{ LEGAL.lastUpdated }}</p>
     </header>
 
+    <section aria-labelledby="alcance">
+      <h2 id="alcance">A qué se aplica</h2>
+      <p>
+        Esta política cubre la web contrarreloj-quiz.com y la app de Contrarreloj para iPhone y
+        iPad. Las dos comparten el mismo ranking y la misma cuenta de jugador. Donde algo cambia
+        según uses la web o la app, se dice expresamente.
+      </p>
+    </section>
+
     <section aria-labelledby="quien">
       <h2 id="quien">Quién es el responsable</h2>
       <p>{{ LEGAL.owner }}.</p>
@@ -72,6 +128,7 @@ const storage = [
 
     <section aria-labelledby="que-guardamos">
       <h2 id="que-guardamos">Qué guardamos en tu dispositivo</h2>
+      <h3>En la web</h3>
       <p>
         Contrarreloj usa cookies y almacenamiento local del navegador. Lo imprescindible para que el
         juego funcione no necesita tu permiso. La analítica solo se activa si la aceptas.
@@ -104,32 +161,70 @@ const storage = [
           </tbody>
         </table>
       </div>
+      <h3>En la app para iPhone y iPad</h3>
+      <p>
+        La app no usa cookies. Guarda en tu dispositivo lo imprescindible para funcionar. Lo que no
+        es imprescindible, la analítica, solo se activa si la aceptas. Todo lo que se guarda solo en
+        tu dispositivo se borra al desinstalar la app.
+      </p>
+      <div class="table-wrap">
+        <table class="policy__table">
+          <caption class="sr-only">
+            Datos que guarda la app de Contrarreloj en tu dispositivo
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Nombre</th>
+              <th scope="col">Para qué sirve</th>
+              <th scope="col">Tipo</th>
+              <th scope="col">Duración</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr v-for="item in appStorage" :key="item.name">
+              <th scope="row">{{ item.name }}</th>
+              <td>{{ item.purpose }}</td>
+              <td>{{ item.kind }}</td>
+              <td>{{ item.duration }}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
 
     <section aria-labelledby="login">
-      <h2 id="login">Iniciar sesión con Google</h2>
+      <h2 id="login">Iniciar sesión con Google o con Apple</h2>
       <p>
-        El modo competitivo requiere iniciar sesión con tu cuenta de Google mediante Firebase
-        Authentication. Para recordar tu sesión, Firebase guarda datos técnicos en tu navegador. Es
+        El modo competitivo requiere iniciar sesión con tu cuenta de Google, en la web y en la app,
+        o con tu Apple ID, solo en la app, mediante Firebase Authentication. Para recordar tu
+        sesión, Firebase guarda datos técnicos en tu navegador o en el llavero de tu dispositivo. Es
         almacenamiento imprescindible para prestar el servicio que solicitas, por eso no necesita tu
         consentimiento y
         <strong>no depende de que aceptes la analítica</strong>.
       </p>
       <p>
-        Al iniciar sesión, Google trata tus datos según su propia política de privacidad. Nosotros
-        recibimos tu nombre, tu foto de perfil, tu correo electrónico y un identificador de usuario.
-        Firebase Authentication guarda estos datos para gestionar tu cuenta. Solo el nombre, la foto
-        y las puntuaciones se publican en el ranking: el correo no se muestra ni se usa para nada
-        más. No recibimos tu contraseña.
+        Al iniciar sesión, Google o Apple tratan tus datos según su propia política de privacidad.
+        Nosotros recibimos tu nombre, tu correo electrónico, un identificador de usuario y, con
+        Google, tu foto de perfil. Firebase Authentication guarda estos datos para gestionar tu
+        cuenta. Solo el nombre, la foto y las puntuaciones se publican en el ranking: el correo no
+        se muestra ni se usa para nada más. No recibimos tu contraseña.
+      </p>
+      <p>
+        Con Apple puedes ocultar tu correo electrónico: en ese caso solo recibimos una dirección
+        privada de Apple. Apple nos da tu nombre únicamente la primera vez que entras.
       </p>
     </section>
 
     <section aria-labelledby="ranking">
       <h2 id="ranking">Datos que se publican en el ranking</h2>
       <p>
-        Si juegas en modo competitivo guardamos tu identificador, tu nombre, tu foto de perfil de
-        Google y tus resultados (puntos, aciertos, fallos, preguntas pasadas, tiempo y dificultad).
-        <strong>Tu nombre, tu foto y tu puntuación son visibles públicamente en el ranking.</strong>
+        Si juegas en modo competitivo guardamos tu identificador, tu nombre, tu foto de perfil (si
+        tu cuenta tiene) y tus resultados (puntos, aciertos, fallos, preguntas pasadas, tiempo,
+        dificultad y categoría).
+        <strong>
+          Tu nombre, tu foto y tu puntuación son visibles públicamente en el ranking, tanto en la
+          web como en la app.
+        </strong>
         El modo arcade no guarda nada de esto.
       </p>
       <p>
@@ -138,11 +233,19 @@ const storage = [
       </p>
       <p>
         Base legal: la ejecución del servicio que solicitas al jugar en modo competitivo. Los datos
-        se conservan mientras mantengas tu entrada en el ranking. Puedes ejercer tus derechos de
-        acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo al
-        contacto indicado arriba; para borrar tu entrada y tu cuenta, dinos el nombre con el que
-        apareces y las eliminaremos. Si crees que no hemos tratado bien tus datos, puedes reclamar
-        ante la Agencia Española de Protección de Datos.
+        se conservan mientras mantengas tu cuenta o tu entrada en el ranking.
+      </p>
+      <p>
+        <strong>Cómo eliminar tu cuenta y tus puntuaciones.</strong>
+        En la app, entra en Ajustes › Eliminar cuenta: te pide iniciar sesión de nuevo y borra tus
+        puntuaciones del ranking y tu cuenta. Como la cuenta es la misma en la web, también
+        desaparece de ella. Si solo usas la web, escríbenos al contacto indicado arriba con el
+        nombre con el que apareces y las eliminaremos.
+      </p>
+      <p>
+        También puedes ejercer tus derechos de acceso, rectificación, supresión, oposición,
+        limitación y portabilidad escribiendo al contacto indicado arriba. Si crees que no hemos
+        tratado bien tus datos, puedes reclamar ante la Agencia Española de Protección de Datos.
       </p>
       <p>
         <strong>Menores:</strong>
@@ -156,7 +259,8 @@ const storage = [
       <h2 id="alojamiento">Alojamiento y transferencias</h2>
       <p>
         El sitio se sirve con Firebase Hosting y los datos del ranking y de las preguntas se guardan
-        en Firestore, en la región europea (eur3). Ambos son servicios de Google, que actúa como
+        en Firestore, en la región europea (eur3). La app se conecta a los mismos servicios
+        (Firestore y Firebase Authentication). Todos son servicios de Google, que actúa como
         encargado del tratamiento. Como cualquier servidor web, Firebase Hosting puede registrar tu
         dirección IP y datos técnicos de tu visita (navegador, página solicitada, fecha) en sus
         registros de funcionamiento y seguridad.
@@ -171,18 +275,19 @@ const storage = [
       <h2 id="formulario">Contacto y reportes de preguntas</h2>
       <p>
         La página de contacto y el reporte de preguntas durante una partida no envían nada desde el
-        sitio. Al pulsar el botón se abre tu propio programa de correo con el texto preparado, y
-        decides tú si lo envías. Ese correo sale de tu cuenta y llega a la nuestra como cualquier
-        otro mensaje.
+        sitio ni desde la app. Lo mismo ocurre con el reporte de un jugador del ranking en la app.
+        Al pulsar el botón se abre tu propio programa de correo con el texto preparado, y decides tú
+        si lo envías. Ese correo sale de tu cuenta y llega a la nuestra como cualquier otro mensaje.
       </p>
       <p>
-        No guardamos en el sitio lo que escribas, ni tu correo, ni nada en tu navegador. Lo que
-        recibamos por correo se usa solo para atender tu mensaje.
+        No guardamos en el sitio ni en la app lo que escribas, ni tu correo. Lo que recibamos por
+        correo se usa solo para atender tu mensaje.
       </p>
     </section>
 
     <section aria-labelledby="analitica">
-      <h2 id="analitica">Analítica con Google Analytics 4</h2>
+      <h2 id="analitica">Analítica</h2>
+      <h3>En la web: Google Analytics 4</h3>
       <p>
         Solo si pulsas «Aceptar» medimos las páginas que se ven y si el inicio de sesión funciona o
         falla. No enviamos tu nombre, correo ni identificador de usuario, y no usamos esos datos
@@ -194,6 +299,19 @@ const storage = [
         ni siquiera se descarga hasta que aceptas. Si rechazas o cambias de opinión, dejamos de
         medir y borramos las cookies de Google Analytics de este sitio. Google puede tratar estos
         datos fuera del Espacio Económico Europeo.
+      </p>
+      <h3>En la app: Firebase Analytics</h3>
+      <p>
+        La analítica está desactivada por defecto. Solo si la aceptas medimos qué pantallas se ven,
+        cómo empiezan y terminan las partidas, si el inicio de sesión funciona o falla y si se
+        comparte un resultado. No enviamos tu nombre, tu correo ni tu identificador de usuario, no
+        usamos el identificador de publicidad (IDFA) y no te seguimos en otras apps ni webs: por eso
+        la app no te pide permiso de seguimiento. Las señales de publicidad están siempre
+        desactivadas.
+      </p>
+      <p>
+        Si rechazas o cambias de opinión, dejamos de medir y borramos el identificador de analítica
+        de este dispositivo. Google puede tratar estos datos fuera del Espacio Económico Europeo.
       </p>
     </section>
 
@@ -210,6 +328,7 @@ const storage = [
       <button type="button" class="btn btn--primary" @click="consent.reopen">
         Cambiar mi elección
       </button>
+      <p>En la app, puedes cambiarla en Ajustes › Estadísticas de uso.</p>
     </section>
 
     <section aria-labelledby="mas">
@@ -218,6 +337,11 @@ const storage = [
         <li>
           <a href="https://policies.google.com/privacy" rel="noopener">
             Política de privacidad de Google
+          </a>
+        </li>
+        <li>
+          <a href="https://www.apple.com/es/legal/privacy/" rel="noopener">
+            Política de privacidad de Apple
           </a>
         </li>
         <li>
@@ -250,6 +374,10 @@ const storage = [
 .policy h2 {
   margin-bottom: 0.5rem;
   font-size: 1.75rem;
+}
+
+.policy h3 {
+  font-size: 1.25rem;
 }
 
 .policy section {

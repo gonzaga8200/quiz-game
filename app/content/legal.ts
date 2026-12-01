@@ -31,7 +31,7 @@ export const LEGAL: LegalInfo = {
   contact: 'https://github.com/gonzaga8200/quiz-game/issues',
   contactHint:
     'Abre una incidencia con el título «Privacidad» y no incluyas datos personales en ella.',
-  lastUpdated: '22 de noviembre de 2026',
+  lastUpdated: '1 de diciembre de 2026',
 }
 
 /** The notice shown in the footer: "© 2026 Gonzalo Moreno Minguito". */
