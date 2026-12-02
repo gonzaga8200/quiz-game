@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "hist-pais-gobernaba-trece-colonias",
+    "text": "¿Qué país gobernaba las Trece Colonias antes de 1776?",
+    "options": [
+      "Portugal",
+      "España",
+      "Gran Bretaña",
+      "Francia"
+    ],
+    "correctIndex": 2,
+    "category": "Historia y Geografía",
+    "difficulty": "muy fácil",
+    "explanation": "Las Trece Colonias de la costa atlántica de Norteamérica pertenecían al Imperio británico y obedecían al rey Jorge III hasta que declararon su independencia en 1776.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-dia-celebra-ee-uu",
+    "text": "¿Qué día celebra EE. UU. su Día de la Independencia?",
+    "options": [
+      "25 de diciembre",
+      "14 de julio",
+      "4 de julio",
+      "1 de enero"
+    ],
+    "correctIndex": 2,
+    "category": "Historia y Geografía",
+    "difficulty": "muy fácil",
+    "explanation": "Se celebra el 4 de julio porque ese día de 1776 el Congreso Continental aprobó el texto de la Declaración de Independencia, aunque la votación a favor de separarse fue el 2 de julio.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-mando-ejercito-continental-durante",
+    "text": "¿Quién mandó el Ejército Continental durante la guerra?",
+    "options": [
+      "Benjamin Franklin",
+      "George Washington",
+      "John Adams",
+      "Thomas Jefferson"
+    ],
+    "correctIndex": 1,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "El Congreso Continental nombró a George Washington comandante en jefe en junio de 1775. Dirigió al ejército patriota durante toda la guerra y más tarde fue el primer presidente del país.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-documento-proclamo-independencia-1776",
+    "text": "¿Qué documento proclamó la independencia en 1776?",
+    "options": [
+      "Constitución de 1787",
+      "Declaración de Independencia",
+      "Carta de Derechos",
+      "Tratado de París"
+    ],
+    "correctIndex": 1,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "La Declaración de Independencia, redactada sobre todo por Thomas Jefferson y aprobada por el Congreso Continental en Filadelfia, anunció la separación de las Trece Colonias de Gran Bretaña.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-redacto-declaracion-independencia",
+    "text": "¿Quién redactó la Declaración de Independencia?",
+    "options": [
+      "John Adams",
+      "Benjamin Franklin",
+      "Thomas Jefferson",
+      "George Washington"
+    ],
+    "correctIndex": 2,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "Thomas Jefferson, delegado de Virginia de 33 años, escribió el borrador entre el 11 y el 28 de junio de 1776. Adams, Franklin y otros miembros del comité revisaron después el texto.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-ciudad-aprobo-declaracion-independencia",
+    "text": "¿En qué ciudad se aprobó la Declaración de Independencia?",
+    "options": [
+      "Richmond",
+      "Boston",
+      "Filadelfia",
+      "Nueva York"
+    ],
+    "correctIndex": 2,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "El Segundo Congreso Continental se reunía en Filadelfia, entonces una de las ciudades más importantes de las colonias, y allí adoptó la Declaración el 4 de julio de 1776.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-colonias-britanicas-declararon-independencia",
+    "text": "¿Cuántas colonias británicas declararon su independencia?",
+    "options": [
+      "13",
+      "10",
+      "15",
+      "12"
+    ],
+    "correctIndex": 0,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "Fueron trece colonias a lo largo de la costa atlántica, desde New Hampshire, al norte, hasta Georgia, al sur. Por eso la bandera estadounidense tiene trece franjas.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-arrojaron-colonos-puerto-boston",
+    "text": "¿Qué arrojaron los colonos al puerto de Boston en 1773?",
+    "options": [
+      "Café",
+      "Té",
+      "Tabaco",
+      "Azúcar"
+    ],
+    "correctIndex": 1,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "El 16 de diciembre de 1773, colonos disfrazados de mohawks lanzaron cientos de cajas de té de la Compañía de las Indias Orientales al mar, en protesta por la Ley del Té. Es el Motín del Té de Boston.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-contra-rey-rebelaron-trece",
+    "text": "¿Contra qué rey se rebelaron las Trece Colonias?",
+    "options": [
+      "Jorge III",
+      "Enrique VIII",
+      "Luis XVI",
+      "Carlos III"
+    ],
+    "correctIndex": 0,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "Jorge III reinó en Gran Bretaña de 1760 a 1820. La Declaración de Independencia enumera sus abusos contra las colonias, por lo que fue el blanco principal de la rebelión.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-impuestos-sin-completa-lema",
+    "text": "«No hay impuestos sin...»: ¿qué completa el lema colonial?",
+    "options": [
+      "permiso del rey",
+      "comercio libre",
+      "tropas en Boston",
+      "representación"
+    ],
+    "correctIndex": 3,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "El lema «No taxation without representation» resumía la queja de los colonos: el Parlamento británico les cobraba impuestos, pero ellos no tenían diputados que los representaran en Londres.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-batallas-1775-abrieron-guerra",
+    "text": "¿Qué batallas de 1775 abrieron la guerra de independencia?",
+    "options": [
+      "Brandywine y Camden",
+      "Lexington y Concord",
+      "Yorktown y Saratoga",
+      "Trenton y Princeton"
+    ],
+    "correctIndex": 1,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "El 19 de abril de 1775, milicianos de Massachusetts se enfrentaron a las tropas británicas en Lexington y Concord. Aquellos primeros combates marcaron el inicio de la guerra de independencia.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-rindio-general-cornwallis-1781",
+    "text": "¿Dónde se rindió el general Cornwallis en 1781?",
+    "options": [
+      "Yorktown",
+      "Saratoga",
+      "Boston",
+      "Trenton"
+    ],
+    "correctIndex": 0,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "Cornwallis quedó rodeado en Yorktown (Virginia) por el ejército de Washington y la flota francesa, y el 19 de octubre de 1781 se rindió con unos 8.000 hombres.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-pais-europeo-firmo-alianza",
+    "text": "¿Qué país europeo firmó una alianza con EE. UU. en 1778?",
+    "options": [
+      "Portugal",
+      "Prusia",
+      "Francia",
+      "Rusia"
+    ],
+    "correctIndex": 2,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "Tras la victoria patriota de Saratoga, Francia firmó un tratado de alianza con Estados Unidos en febrero de 1778 y entró en la guerra contra Gran Bretaña.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-ano-aprobo-declaracion-independencia",
+    "text": "¿En qué año se aprobó la Declaración de Independencia?",
+    "options": [
+      "1776",
+      "1775",
+      "1789",
+      "1783"
+    ],
+    "correctIndex": 0,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "El Congreso aprobó el texto el 4 de julio de 1776, un año después de los primeros combates de Lexington y Concord y siete años antes de que Gran Bretaña reconociera la independencia.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-tratado-1783-reconocio-independencia",
+    "text": "¿Qué tratado de 1783 reconoció la independencia de EE. UU.?",
+    "options": [
+      "Tratado de Westfalia",
+      "Tratado de Gante",
+      "Tratado de Utrecht",
+      "Tratado de París"
+    ],
+    "correctIndex": 3,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "El Tratado de París, firmado el 3 de septiembre de 1783, puso fin oficialmente a la guerra y Gran Bretaña reconoció a Estados Unidos como nación independiente.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-ley-1765-gravo-papeles",
+    "text": "¿Qué ley de 1765 gravó papeles y periódicos con un sello?",
+    "options": [
+      "Ley del Té",
+      "Ley del Timbre",
+      "Ley de Navegación",
+      "Ley del Azúcar"
+    ],
+    "correctIndex": 1,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "La Ley del Timbre (Stamp Act) obligaba a pagar un impuesto por documentos legales, periódicos y otros impresos. Provocó tal rechazo en las colonias que el Parlamento la derogó en 1766.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-inventor-pararrayos-firmo-declaracion",
+    "text": "¿Qué inventor del pararrayos firmó la Declaración?",
+    "options": [
+      "Thomas Edison",
+      "Robert Fulton",
+      "Samuel Morse",
+      "Benjamin Franklin"
+    ],
+    "correctIndex": 3,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "Benjamin Franklin, científico, impresor y diplomático, inventó el pararrayos y formó parte del Comité de los Cinco que preparó la Declaración. Después consiguió la alianza con Francia.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-cabalgo-avisando-avance-britanico",
+    "text": "¿Quién cabalgó avisando del avance británico en 1775?",
+    "options": [
+      "Patrick Henry",
+      "Samuel Adams",
+      "Nathan Hale",
+      "Paul Revere"
+    ],
+    "correctIndex": 3,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "En la noche del 18 de abril de 1775, Paul Revere y otros jinetes como William Dawes cabalgaron para avisar del avance de las tropas británicas. Revere es el más recordado.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-llamo-asamblea-colonias-rebeldes",
+    "text": "¿Cómo se llamó la asamblea de las colonias rebeldes?",
+    "options": [
+      "Asamblea Nacional",
+      "Senado Federal",
+      "Congreso Continental",
+      "Cámara de los Lores"
+    ],
+    "correctIndex": 2,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "El Congreso Continental reunió a delegados de las colonias: el primero se celebró en 1774 y el segundo, desde 1775, dirigió la guerra y aprobó la independencia.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-escribio-panfleto-sentido-comun",
+    "text": "¿Quién escribió el panfleto «Sentido común» de 1776?",
+    "options": [
+      "James Madison",
+      "John Dickinson",
+      "Patrick Henry",
+      "Thomas Paine"
+    ],
+    "correctIndex": 3,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "Thomas Paine publicó «Sentido común» en enero de 1776. Defendía la independencia con un lenguaje sencillo y se difundió ampliamente, lo que animó a muchos colonos a apoyar la ruptura.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-rio-cruzo-washington-navidad",
+    "text": "¿Qué río cruzó Washington en la Navidad de 1776?",
+    "options": [
+      "Misisipi",
+      "Potomac",
+      "Hudson",
+      "Delaware"
+    ],
+    "correctIndex": 3,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "En la noche del 25 de diciembre de 1776, Washington cruzó el río Delaware con sus tropas y sorprendió al día siguiente a los mercenarios hesianos en Trenton.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-inverno-ejercito-patriota-1777",
+    "text": "¿Dónde invernó el ejército patriota en 1777-1778?",
+    "options": [
+      "Boston",
+      "Yorktown",
+      "Valley Forge",
+      "Saratoga"
+    ],
+    "correctIndex": 2,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "En Valley Forge, Pensilvania, el ejército sufrió hambre, frío y enfermedades. Allí el barón von Steuben lo adiestró y lo convirtió en una fuerza mucho más profesional.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-ley-1765-obligo-alojar",
+    "text": "¿Qué ley de 1765 obligó a alojar soldados en las colonias?",
+    "options": [
+      "Ley del Té",
+      "Ley del Timbre",
+      "Ley de Alojamiento",
+      "Ley de Quebec"
+    ],
+    "correctIndex": 2,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "La Ley de Alojamiento (Quartering Act) exigía a las colonias dar cobijo y suministros a las tropas británicas, lo que aumentó el malestar contra Londres.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-puerto-cerro-gran-bretana",
+    "text": "¿Qué puerto cerró Gran Bretaña como castigo en 1774?",
+    "options": [
+      "Boston",
+      "Filadelfia",
+      "Charleston",
+      "Nueva York"
+    ],
+    "correctIndex": 0,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "La Ley del Puerto de Boston, de marzo de 1774, cerró el puerto hasta que se pagara el té destruido. Fue la primera de las leyes que los colonos llamaron Intolerables.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-apodo-tenian-soldados-britanicos",
+    "text": "¿Qué apodo tenían los soldados británicos por su uniforme?",
+    "options": [
+      "Casacas rojas",
+      "Boinas verdes",
+      "Casacas azules",
+      "Capas negras"
+    ],
+    "correctIndex": 0,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "Los soldados británicos vestían chaquetas rojas, y los colonos los llamaban «casacas rojas» (redcoats). Los patriotas solían llevar uniformes azules o ropa civil.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-llamo-tiroteo-boston-marzo",
+    "text": "¿Cómo se llamó el tiroteo de Boston de marzo de 1770?",
+    "options": [
+      "Batalla de Bunker Hill",
+      "Motín del Té",
+      "Asedio de Boston",
+      "Masacre de Boston"
+    ],
+    "correctIndex": 3,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "El 5 de marzo de 1770, soldados británicos dispararon contra una multitud en Boston. Los patriotas difundieron el suceso por todas las colonias como la «Masacre de Boston».",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-joven-noble-frances-lucho",
+    "text": "¿Qué joven noble francés luchó junto a Washington?",
+    "options": [
+      "Napoleón Bonaparte",
+      "Cardenal Richelieu",
+      "Duque de Orleans",
+      "Marqués de Lafayette"
+    ],
+    "correctIndex": 3,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "El marqués de Lafayette llegó a América con 19 años, fue nombrado general y combatió junto a Washington. Participó de manera destacada en la campaña de Yorktown.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-militar-espanol-vencio-britanicos",
+    "text": "¿Qué militar español venció a los británicos en Pensacola?",
+    "options": [
+      "Hernán Cortés",
+      "Álvaro de Bazán",
+      "Blas de Lezo",
+      "Bernardo de Gálvez"
+    ],
+    "correctIndex": 3,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "Bernardo de Gálvez, gobernador de la Luisiana española, conquistó Pensacola a los británicos en 1781. Su campaña protegió el Misisipi y fue una gran ayuda para los patriotas.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-llamaba-colonos-fieles-corona",
+    "text": "¿Cómo se llamaba a los colonos fieles a la Corona?",
+    "options": [
+      "Federalistas",
+      "Minutemen",
+      "Patriotas",
+      "Lealistas"
+    ],
+    "correctIndex": 3,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "Los lealistas apoyaron a Gran Bretaña durante la guerra. Muchos acabaron abandonando Estados Unidos, sobre todo hacia Canadá, tras la victoria patriota.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-llamo-milicianos-listos-minuto",
+    "text": "¿Cómo se llamó a los milicianos listos «en un minuto»?",
+    "options": [
+      "Minutemen",
+      "Green Berets",
+      "Rough Riders",
+      "Texas Rangers"
+    ],
+    "correctIndex": 0,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "Los «minutemen» eran milicianos de Nueva Inglaterra entrenados para movilizarse en un minuto. Se enfrentaron a los británicos en Lexington y Concord.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-fue-primer-presidente-estados",
+    "text": "¿Quién fue el primer presidente de Estados Unidos?",
+    "options": [
+      "Thomas Jefferson",
+      "George Washington",
+      "John Adams",
+      "Alexander Hamilton"
+    ],
+    "correctIndex": 1,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "George Washington, jefe del ejército patriota, fue elegido primer presidente y tomó posesión en 1789, tras la aprobación de la Constitución.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-delegado-firmo-letra-enorme",
+    "text": "¿Qué delegado firmó con una letra enorme la Declaración?",
+    "options": [
+      "Button Gwinnett",
+      "Samuel Adams",
+      "Roger Sherman",
+      "John Hancock"
+    ],
+    "correctIndex": 3,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "John Hancock, presidente del Congreso, estampó una firma grande y llamativa. Hoy «John Hancock» se usa en inglés estadounidense como sinónimo coloquial de «firma».",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-oceano-banaba-costa-trece",
+    "text": "¿Qué océano bañaba la costa de las Trece Colonias?",
+    "options": [
+      "Atlántico",
+      "Pacífico",
+      "Índico",
+      "Ártico"
+    ],
+    "correctIndex": 0,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "Las Trece Colonias ocupaban la franja de la costa atlántica de Norteamérica. Por el Atlántico llegaban los barcos y los productos de Gran Bretaña.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-idioma-redacto-declaracion-independencia",
+    "text": "¿En qué idioma se redactó la Declaración de Independencia?",
+    "options": [
+      "Inglés",
+      "Alemán",
+      "Latín",
+      "Francés"
+    ],
+    "correctIndex": 0,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "La Declaración se escribió en inglés, la lengua de las colonias. En Filadelfia, el impresor John Dunlap la imprimió en la noche del 4 de julio de 1776.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-desde-capital-gobernaba-rey",
+    "text": "¿Desde qué capital gobernaba el rey a las colonias?",
+    "options": [
+      "Madrid",
+      "Londres",
+      "París",
+      "Ámsterdam"
+    ],
+    "correctIndex": 1,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "El rey Jorge III y el Parlamento gobernaban las Trece Colonias desde Londres, a miles de kilómetros, y por eso muchos colonos sentían que no los representaba.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-llama-lideres-independencia-ee",
+    "text": "¿Cómo se llama a los líderes de la independencia de EE. UU.?",
+    "options": [
+      "Cruzados",
+      "Padres Fundadores",
+      "Conquistadores",
+      "Peregrinos"
+    ],
+    "correctIndex": 1,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "Se llama «Padres Fundadores» a figuras como Washington, Jefferson, Franklin, Adams o Madison, que impulsaron la independencia y fundaron la república.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-siglo-independizo-estados-unidos",
+    "text": "¿En qué siglo se independizó Estados Unidos?",
+    "options": [
+      "Siglo XVIII",
+      "Siglo XVII",
+      "Siglo XIX",
+      "Siglo XVI"
+    ],
+    "correctIndex": 0,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "La independencia se declaró en 1776 y Gran Bretaña la reconoció en 1783, dos fechas del siglo XVIII.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-texto-1787-organizo-nuevo",
+    "text": "¿Qué texto de 1787 organizó el nuevo país?",
+    "options": [
+      "Pacto Federal",
+      "Carta Magna",
+      "Código Civil",
+      "Constitución"
+    ],
+    "correctIndex": 3,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "La Constitución, redactada en la Convención de Filadelfia de 1787, sustituyó a los Artículos de la Confederación y creó el gobierno federal que sigue vigente.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-fue-segundo-presidente-estados",
+    "text": "¿Quién fue el segundo presidente de Estados Unidos?",
+    "options": [
+      "James Madison",
+      "John Adams",
+      "Thomas Jefferson",
+      "Alexander Hamilton"
+    ],
+    "correctIndex": 1,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "John Adams fue un gran defensor de la independencia en el Congreso Continental. Presidió el país de 1797 a 1801, como sucesor de Washington.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-llama-ee-uu-guerra",
+    "text": "¿Cómo se llama en EE. UU. la guerra de 1775 a 1783?",
+    "options": [
+      "Guerra de 1812",
+      "Guerra de Secesión",
+      "Guerra del Golfo",
+      "Guerra Revolucionaria"
+    ],
+    "correctIndex": 3,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "En Estados Unidos se conoce como Guerra Revolucionaria (Revolutionary War). En español suele llamarse Guerra de Independencia de los Estados Unidos.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-gran-territorio-norte-siguio",
+    "text": "¿Qué gran territorio al norte siguió siendo británico?",
+    "options": [
+      "Cuba",
+      "México",
+      "Luisiana",
+      "Canadá"
+    ],
+    "correctIndex": 3,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "Las colonias británicas del norte, como Quebec y Nueva Escocia, no se unieron a la rebelión y siguieron en el Imperio británico. Allí se refugiaron muchos lealistas.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-reino-europeo-ademas-francia",
+    "text": "¿Qué reino europeo, además de Francia, ayudó en secreto?",
+    "options": [
+      "Rusia",
+      "Suecia",
+      "España",
+      "Portugal"
+    ],
+    "correctIndex": 2,
+    "category": "Historia y Geografía",
+    "difficulty": "fácil",
+    "explanation": "Desde 1776 España, aliada de Francia, envió a los patriotas dinero, pólvora, armas y uniformes por Nueva Orleans y La Habana. En 1779 entró en la guerra contra Gran Bretaña.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-dia-voto-congreso-favor",
+    "text": "¿Qué día votó el Congreso a favor de la independencia?",
+    "options": [
+      "4 de julio",
+      "2 de julio",
+      "1 de julio",
+      "7 de junio"
+    ],
+    "correctIndex": 1,
+    "category": "Historia y Geografía",
+    "difficulty": "medio",
+    "explanation": "El 2 de julio de 1776 el Congreso aprobó la resolución de Lee a favor de la independencia. Dos días después, el 4 de julio, aprobó el texto de la Declaración.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-colina-libro-realmente-batalla",
+    "text": "¿En qué colina se libró realmente la batalla de Bunker Hill?",
+    "options": [
+      "Capitol Hill",
+      "Breed's Hill",
+      "Cemetery Hill",
+      "Beacon Hill"
+    ],
+    "correctIndex": 1,
+    "category": "Historia y Geografía",
+    "difficulty": "medio",
+    "explanation": "Aunque la batalla del 17 de junio de 1775 lleva el nombre de Bunker Hill, la mayor parte de los combates se produjo en Breed's Hill, cerca de Boston.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-victoria-1777-impulso-alianza",
+    "text": "¿Qué victoria de 1777 impulsó la alianza con Francia?",
+    "options": [
+      "Trenton",
+      "Saratoga",
+      "Brandywine",
+      "Germantown"
+    ],
+    "correctIndex": 1,
+    "category": "Historia y Geografía",
+    "difficulty": "medio",
+    "explanation": "La rendición del ejército de Burgoyne en Saratoga, en octubre de 1777, mostró que los patriotas podían vencer a Gran Bretaña, y Francia aceptó la alianza en febrero de 1778.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-general-britanico-rindio-saratoga",
+    "text": "¿Qué general británico se rindió en Saratoga?",
+    "options": [
+      "Charles Cornwallis",
+      "Thomas Gage",
+      "William Howe",
+      "John Burgoyne"
+    ],
+    "correctIndex": 3,
+    "category": "Historia y Geografía",
+    "difficulty": "medio",
+    "explanation": "John Burgoyne, apodado «Gentleman Johnny», se rindió ante Horatio Gates con casi 7.000 hombres en octubre de 1777. Fue la rendición de un ejército británico completo, algo inédito hasta entonces.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-ano-rindio-cornwallis-yorktown",
+    "text": "¿En qué año se rindió Cornwallis en Yorktown?",
+    "options": [
+      "1779",
+      "1778",
+      "1781",
+      "1783"
+    ],
+    "correctIndex": 2,
+    "category": "Historia y Geografía",
+    "difficulty": "medio",
+    "explanation": "Cornwallis se rindió el 19 de octubre de 1781. Fue la última gran batalla terrestre de la guerra, aunque la paz no se firmó hasta 1783.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-llamaron-colonos-leyes-punitivas",
+    "text": "¿Cómo llamaron los colonos a las leyes punitivas de 1774?",
+    "options": [
+      "Leyes de Navegación",
+      "Leyes Townshend",
+      "Leyes del Timbre",
+      "Leyes Intolerables"
+    ],
+    "correctIndex": 3,
+    "category": "Historia y Geografía",
+    "difficulty": "medio",
+    "explanation": "Tras el Motín del Té, el Parlamento aprobó en 1774 varias leyes de castigo contra Massachusetts. En Gran Bretaña se llamaron Leyes Coercitivas, pero los colonos las llamaron Intolerables.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-tres-estadounidenses-firmaron-tratado",
+    "text": "¿Qué tres estadounidenses firmaron el Tratado de París?",
+    "options": [
+      "Franklin, Laurens y Jefferson",
+      "Jefferson, Madison y Hamilton",
+      "Washington, Hamilton y Jay",
+      "Adams, Franklin y Jay"
+    ],
+    "correctIndex": 3,
+    "category": "Historia y Geografía",
+    "difficulty": "medio",
+    "explanation": "Firmaron por Estados Unidos John Adams, Benjamin Franklin y John Jay, que negociaron en París con el británico David Hartley el 3 de septiembre de 1783.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-honor-concedio-ee-uu",
+    "text": "¿Qué honor concedió EE. UU. a Gálvez en 2014?",
+    "options": [
+      "Un título de general honorario",
+      "La ciudadanía honoraria",
+      "Una moneda con su rostro",
+      "Una medalla de oro del Congreso"
+    ],
+    "correctIndex": 1,
+    "category": "Historia y Geografía",
+    "difficulty": "medio",
+    "explanation": "En diciembre de 2014 el presidente Obama firmó la resolución del Congreso que concedió a Bernardo de Gálvez la ciudadanía honoraria de Estados Unidos, un honor reservado a muy pocas personas.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-ciudad-florida-tomo-galvez",
+    "text": "¿Qué ciudad de Florida tomó Gálvez a los británicos?",
+    "options": [
+      "Miami",
+      "Pensacola",
+      "Tampa",
+      "San Agustín"
+    ],
+    "correctIndex": 1,
+    "category": "Historia y Geografía",
+    "difficulty": "medio",
+    "explanation": "Tras dos meses de asedio, las tropas españolas de Gálvez tomaron Pensacola, capital de la Florida Occidental británica, en mayo de 1781.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-mando-tropas-francesas-tierra",
+    "text": "¿Quién mandó las tropas francesas de tierra en Yorktown?",
+    "options": [
+      "Conde de Vergennes",
+      "Marqués de Lafayette",
+      "Almirante De Grasse",
+      "Conde de Rochambeau"
+    ],
+    "correctIndex": 3,
+    "category": "Historia y Geografía",
+    "difficulty": "medio",
+    "explanation": "El conde de Rochambeau llegó a Rhode Island en 1780 y dirigió el ejército francés. Con Washington planeó la marcha hacia Virginia que acorraló a Cornwallis.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-general-britanico-ocupo-filadelfia",
+    "text": "¿Qué general británico ocupó Filadelfia en 1777?",
+    "options": [
+      "Henry Clinton",
+      "William Howe",
+      "John Burgoyne",
+      "Thomas Gage"
+    ],
+    "correctIndex": 1,
+    "category": "Historia y Geografía",
+    "difficulty": "medio",
+    "explanation": "William Howe tomó Filadelfia, la capital patriota, en septiembre de 1777, y el Congreso tuvo que huir. Mientras tanto, Burgoyne era derrotado en Saratoga.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-mercenarios-alemanes-derroto-washington",
+    "text": "¿Qué mercenarios alemanes derrotó Washington en Trenton?",
+    "options": [
+      "Prusianos",
+      "Bávaros",
+      "Hesianos",
+      "Austriacos"
+    ],
+    "correctIndex": 2,
+    "category": "Historia y Geografía",
+    "difficulty": "medio",
+    "explanation": "Los hesianos eran soldados alemanes de Hesse contratados por Gran Bretaña. Washington los sorprendió el 26 de diciembre de 1776 y capturó a más de novecientos.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-prohibio-proclamacion-real-1763",
+    "text": "¿Qué prohibió la Proclamación Real de 1763?",
+    "options": [
+      "Colonizar al oeste de los Apalaches",
+      "Fundar nuevas ciudades portuarias",
+      "Imprimir periódicos sin licencia",
+      "Comerciar con el Caribe francés"
+    ],
+    "correctIndex": 0,
+    "category": "Historia y Geografía",
+    "difficulty": "medio",
+    "explanation": "Tras la guerra con Francia, Londres prohibió asentarse al oeste de los Apalaches. Muchos colonos lo vieron como un freno injusto a su expansión.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-suplica-paz-envio-congreso",
+    "text": "¿Qué súplica de paz envió el Congreso al rey en 1775?",
+    "options": [
+      "Acta de Independencia",
+      "Petición de la Rama de Olivo",
+      "Carta de Derechos de Virginia",
+      "Manifiesto del Té"
+    ],
+    "correctIndex": 1,
+    "category": "Historia y Geografía",
+    "difficulty": "medio",
+    "explanation": "La Petición de la Rama de Olivo fue un último intento de reconciliación con Jorge III. El rey no la aceptó y declaró a las colonias en estado de rebelión.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-reunio-congreso-ley-timbre",
+    "text": "¿Dónde se reunió el Congreso de la Ley del Timbre en 1765?",
+    "options": [
+      "Nueva York",
+      "Boston",
+      "Charleston",
+      "Filadelfia"
+    ],
+    "correctIndex": 0,
+    "category": "Historia y Geografía",
+    "difficulty": "medio",
+    "explanation": "En octubre de 1765, delegados de varias colonias se reunieron en Nueva York para protestar contra la Ley del Timbre. Fue una de las primeras acciones conjuntas de las colonias.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-nombro-congreso-washington-jefe",
+    "text": "¿Cuándo nombró el Congreso a Washington jefe del ejército?",
+    "options": [
+      "En mayo de 1774",
+      "En julio de 1776",
+      "En junio de 1775",
+      "En enero de 1777"
+    ],
+    "correctIndex": 2,
+    "category": "Historia y Geografía",
+    "difficulty": "medio",
+    "explanation": "En junio de 1775, poco después de Lexington y Concord, el Congreso eligió a Washington comandante en jefe del nuevo Ejército Continental.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-prusiano-adiestro-ejercito-patriota",
+    "text": "¿Qué prusiano adiestró al ejército patriota en Valley Forge?",
+    "options": [
+      "Tadeusz Kościuszko",
+      "Barón von Steuben",
+      "Casimiro Pulaski",
+      "Johann de Kalb"
+    ],
+    "correctIndex": 1,
+    "category": "Historia y Geografía",
+    "difficulty": "medio",
+    "explanation": "Friedrich von Steuben llegó a Valley Forge en febrero de 1778 e implantó un entrenamiento riguroso. Transformó a los soldados de Washington en una fuerza mucho más profesional.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-general-patriota-paso-britanicos",
+    "text": "¿Qué general patriota se pasó a los británicos en 1780?",
+    "options": [
+      "Benedict Arnold",
+      "Nathanael Greene",
+      "Anthony Wayne",
+      "Horatio Gates"
+    ],
+    "correctIndex": 0,
+    "category": "Historia y Geografía",
+    "difficulty": "medio",
+    "explanation": "Benedict Arnold, héroe patriota en Saratoga, intentó entregar el fuerte de West Point a los británicos en 1780. Al descubrirse la trama huyó, y su nombre pasó a ser sinónimo de traidor.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-grupo-organizo-protestas-contra",
+    "text": "¿Qué grupo organizó protestas contra la Ley del Timbre?",
+    "options": [
+      "Caballeros del Té",
+      "Hijos de la Corona",
+      "Hijos de la Libertad",
+      "Guardia del Congreso"
+    ],
+    "correctIndex": 2,
+    "category": "Historia y Geografía",
+    "difficulty": "medio",
+    "explanation": "Los Hijos de la Libertad, con Samuel Adams entre sus líderes, organizaron protestas, boicots y actos de presión contra los recaudadores de la Ley del Timbre.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-colonia-abstuvo-votacion-julio",
+    "text": "¿Qué colonia se abstuvo en la votación del 2 de julio?",
+    "options": [
+      "Virginia",
+      "Maryland",
+      "Nueva York",
+      "Pensilvania"
+    ],
+    "correctIndex": 2,
+    "category": "Historia y Geografía",
+    "difficulty": "medio",
+    "explanation": "La resolución de independencia salió adelante por 12 votos a cero, porque la delegación de Nueva York se abstuvo a la espera de instrucciones de su asamblea.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-delegados-firmaron-declaracion-independencia",
+    "text": "¿Cuántos delegados firmaron la Declaración de Independencia?",
+    "options": [
+      "39",
+      "48",
+      "13",
+      "56"
+    ],
+    "correctIndex": 3,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "Firmaron 56 delegados, con John Hancock a la cabeza. La mayoría estampó su firma el 2 de agosto de 1776 en la copia en pergamino, y los demás lo hicieron más tarde.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-escribio-mano-copia-pergamino",
+    "text": "¿Quién escribió a mano la copia en pergamino oficial?",
+    "options": [
+      "John Dunlap",
+      "Edmund Randolph",
+      "Charles Thomson",
+      "Timothy Matlack"
+    ],
+    "correctIndex": 3,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "Se atribuye al escribano Timothy Matlack la copia manuscrita sobre pergamino que se conserva en los Archivos Nacionales. John Dunlap fue el impresor de la primera edición impresa.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-hojas-imprimio-dunlap-julio",
+    "text": "¿Cuántas hojas imprimió Dunlap el 4 de julio, aprox.?",
+    "options": [
+      "Unas 20.000",
+      "Unas 2.000",
+      "Unas 20",
+      "Unas 200"
+    ],
+    "correctIndex": 3,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "Se calcula que John Dunlap imprimió unas 200 copias esa noche, en la primera edición de la Declaración. Fue la única versión que vio la mayoría de los estadounidenses durante décadas.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-formo-parte-comite-cinco",
+    "text": "¿Quién formó parte del Comité de los Cinco de 1776?",
+    "options": [
+      "Patrick Henry",
+      "Roger Sherman",
+      "Alexander Hamilton",
+      "James Madison"
+    ],
+    "correctIndex": 1,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "El comité lo formaban John Adams, Thomas Jefferson, Benjamin Franklin, Robert R. Livingston y Roger Sherman. Jefferson redactó el borrador y los demás lo revisaron.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-dia-presento-richard-henry",
+    "text": "¿Qué día presentó Richard Henry Lee su resolución?",
+    "options": [
+      "7 de junio",
+      "2 de julio",
+      "4 de julio",
+      "10 de mayo"
+    ],
+    "correctIndex": 0,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "El 7 de junio de 1776, Richard Henry Lee, de Virginia, propuso declarar libres e independientes a las colonias unidas. John Adams secundó la moción.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-dos-nombres-figuraban-hoja",
+    "text": "¿Qué dos nombres figuraban en la hoja impresa de Dunlap?",
+    "options": [
+      "Hancock y Thomson",
+      "Jefferson y Franklin",
+      "Lee y Livingston",
+      "Adams y Sherman"
+    ],
+    "correctIndex": 0,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "La hoja de Dunlap solo incluía los nombres impresos de John Hancock, presidente del Congreso, y de Charles Thomson, secretario. La primera edición con todos los firmantes fue la de Goddard, de enero de 1777.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-tercer-comisionado-negocio-paris",
+    "text": "¿Qué tercer comisionado negoció en París con Franklin y Lee?",
+    "options": [
+      "Robert Morris",
+      "Silas Deane",
+      "Henry Laurens",
+      "John Jay"
+    ],
+    "correctIndex": 1,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "Silas Deane, antiguo delegado de Connecticut, fue el tercer comisionado que, junto a Franklin y Arthur Lee, firmó en París los tratados con Francia en 1778.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-tratado-secreto-1779-unio",
+    "text": "¿Qué tratado secreto de 1779 unió a España y Francia?",
+    "options": [
+      "Tratado de Aranjuez",
+      "Tratado de Utrecht",
+      "Tratado de Tordesillas",
+      "Tratado de Madrid"
+    ],
+    "correctIndex": 0,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "En el tratado secreto de Aranjuez, de abril de 1779, Francia prometió ayudar a España a recuperar Gibraltar y Menorca, y España se unió a la guerra contra Gran Bretaña.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-plaza-tomo-galvez-1780",
+    "text": "¿Qué plaza tomó Gálvez en 1780, antes de Pensacola?",
+    "options": [
+      "Mobile",
+      "Nueva Orleans",
+      "Charleston",
+      "Savannah"
+    ],
+    "correctIndex": 0,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "Bernardo de Gálvez tomó Mobile en marzo de 1780 y Pensacola en 1781, después de avanzar antes por el Misisipi en Manchac, Baton Rouge y Natchez.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-localidad-malaguena-nacio-bernardo",
+    "text": "¿En qué localidad malagueña nació Bernardo de Gálvez?",
+    "options": [
+      "Vélez-Málaga",
+      "Ronda",
+      "Macharaviaya",
+      "Antequera"
+    ],
+    "correctIndex": 2,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "Bernardo de Gálvez nació en Macharaviaya (Málaga) en 1746. Murió en Tacubaya, México, en 1786, siendo virrey de Nueva España.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-dia-1777-rindio-burgoyne",
+    "text": "¿Qué día de 1777 se rindió Burgoyne en Saratoga?",
+    "options": [
+      "6 de julio",
+      "7 de octubre",
+      "17 de octubre",
+      "19 de septiembre"
+    ],
+    "correctIndex": 2,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "Tras negociar durante una semana, Burgoyne se rindió ante Horatio Gates el 17 de octubre de 1777, cerca de Saratoga, en el estado de Nueva York.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-empezo-sitio-yorktown",
+    "text": "¿Cuándo empezó el sitio de Yorktown?",
+    "options": [
+      "5 de septiembre de 1781",
+      "9 de octubre de 1781",
+      "28 de septiembre de 1781",
+      "19 de octubre de 1781"
+    ],
+    "correctIndex": 2,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "Las tropas franco-estadounidenses comenzaron el cerco de Yorktown el 28 de septiembre de 1781. El bombardeo empezó el 9 de octubre y la rendición llegó el 19.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-batalla-naval-1781-dejo",
+    "text": "¿Qué batalla naval de 1781 dejó a Cornwallis sin ayuda?",
+    "options": [
+      "Batalla de Dogger Bank",
+      "Batalla de Cabo San Vicente",
+      "Batalla de los Cabos de Virginia",
+      "Batalla de los Santos"
+    ],
+    "correctIndex": 2,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "El 5 de septiembre de 1781, la flota francesa de De Grasse venció a la británica en los Cabos de Virginia y bloqueó la bahía de Chesapeake, aislando a Cornwallis.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-britanicos-rindieron-yorktown-aprox",
+    "text": "¿Cuántos británicos se rindieron en Yorktown, aprox.?",
+    "options": [
+      "Unos 15.000",
+      "Unos 8.000",
+      "Unos 30.000",
+      "Unos 3.000"
+    ],
+    "correctIndex": 1,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "Cornwallis entregó a unos 8.000 soldados y marinos, y unos 240 cañones. Fue la rendición de un ejército británico que selló el final de los grandes combates.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-firmo-tratado-paris-1783",
+    "text": "¿Dónde se firmó el Tratado de París de 1783?",
+    "options": [
+      "Hôtel des Invalides",
+      "Hôtel d'York",
+      "Hôtel de Ville",
+      "Hôtel de Crillon"
+    ],
+    "correctIndex": 1,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "Adams, Franklin, Jay y el británico Hartley firmaron el tratado el 3 de septiembre de 1783 en el Hôtel d'York, en la actual rue Jacob de París.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-firmo-tratado-paris-gran",
+    "text": "¿Quién firmó el Tratado de París por Gran Bretaña?",
+    "options": [
+      "David Hartley",
+      "Richard Oswald",
+      "Lord North",
+      "William Pitt"
+    ],
+    "correctIndex": 0,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "David Hartley firmó por Gran Bretaña. Richard Oswald había negociado antes con Franklin, pero fue Hartley quien rubricó el tratado definitivo.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-ratifico-congreso-tratado-paris",
+    "text": "¿Cuándo ratificó el Congreso el Tratado de París?",
+    "options": [
+      "14 de enero de 1784",
+      "19 de octubre de 1783",
+      "3 de septiembre de 1783",
+      "4 de julio de 1784"
+    ],
+    "correctIndex": 0,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "Aunque el tratado se firmó en septiembre de 1783, el Congreso de la Confederación no lo ratificó hasta el 14 de enero de 1784.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-cajas-te-tiraron-motin",
+    "text": "¿Cuántas cajas de té tiraron en el Motín del Té?",
+    "options": [
+      "1.000",
+      "500",
+      "342",
+      "100"
+    ],
+    "correctIndex": 2,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "Según el recuento más aceptado, los colonos arrojaron al mar 342 cajas de té de la Compañía de las Indias Orientales el 16 de diciembre de 1773.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-personas-murieron-masacre-boston",
+    "text": "¿Cuántas personas murieron en la Masacre de Boston?",
+    "options": [
+      "Once",
+      "Nueve",
+      "Cinco",
+      "Tres"
+    ],
+    "correctIndex": 2,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "Cinco colonos murieron en el tiroteo del 5 de marzo de 1770 y otros seis resultaron heridos. Nueve soldados dispararon y fueron juzgados después.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-futuro-presidente-defendio-soldados",
+    "text": "¿Qué futuro presidente defendió a los soldados de Boston?",
+    "options": [
+      "James Madison",
+      "Thomas Jefferson",
+      "John Adams",
+      "George Washington"
+    ],
+    "correctIndex": 2,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "John Adams, pese a ser patriota, asumió la defensa de los soldados acusados por la Masacre de Boston y logró que casi todos fueran absueltos, porque creía en un juicio justo.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-productos-gravaron-leyes-townshend",
+    "text": "¿Qué productos gravaron las Leyes Townshend de 1767?",
+    "options": [
+      "Vidrio, plomo, papel y té",
+      "Trigo, maíz y tabaco",
+      "Sellos, naipes y dados",
+      "Azúcar, melaza, café y ron"
+    ],
+    "correctIndex": 0,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "Las Leyes Townshend impusieron aranceles al vidrio, el plomo, la pintura, el papel y el té importados. Se derogaron en 1770, salvo el impuesto del té.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-ley-1766-afirmo-poder",
+    "text": "¿Qué ley de 1766 afirmó el poder del Parlamento?",
+    "options": [
+      "Ley del Azúcar",
+      "Ley del Timbre",
+      "Ley Declaratoria",
+      "Ley de Quebec"
+    ],
+    "correctIndex": 2,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "Al derogar la Ley del Timbre, el Parlamento aprobó la Ley Declaratoria, que afirmaba su derecho a legislar para las colonias y a cobrarles impuestos cuando quisiera.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-ley-1774-extendio-quebec",
+    "text": "¿Qué ley de 1774 extendió Quebec hasta el río Ohio?",
+    "options": [
+      "Ley de Quebec",
+      "Ley del Té",
+      "Ley de Alojamiento",
+      "Ley de Navegación"
+    ],
+    "correctIndex": 0,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "La Ley de Quebec, de 1774, extendió el territorio de esa provincia hasta el río Ohio, lo que irritó a los colonos con aspiraciones de expansión hacia el oeste.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-barco-britanico-fue-incendiado",
+    "text": "¿Qué barco británico fue incendiado en Rhode Island en 1772?",
+    "options": [
+      "Dartmouth",
+      "Bounty",
+      "Endeavour",
+      "Gaspee"
+    ],
+    "correctIndex": 3,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "En junio de 1772, colonos de Rhode Island asaltaron e incendiaron la goleta de aduanas Gaspee, que perseguía contrabandistas. Fue un episodio clave de la creciente tensión con Londres.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-creo-primer-comite-correspondencia",
+    "text": "¿Quién creó el primer Comité de Correspondencia, en 1772?",
+    "options": [
+      "Paul Revere",
+      "John Hancock",
+      "Samuel Adams",
+      "Patrick Henry"
+    ],
+    "correctIndex": 2,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "Samuel Adams impulsó en Boston el primer Comité de Correspondencia, una red para compartir noticias y coordinar la resistencia entre las colonias.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-reunio-primer-congreso-continental",
+    "text": "¿Dónde se reunió el Primer Congreso Continental en 1774?",
+    "options": [
+      "Old South Church",
+      "Faneuil Hall",
+      "Carpenters' Hall",
+      "Independence Hall"
+    ],
+    "correctIndex": 2,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "El Primer Congreso Continental se reunió entre septiembre y octubre de 1774 en Carpenters' Hall, Filadelfia, y acordó boicotear los productos británicos.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-estado-fue-ultimo-ratificar",
+    "text": "¿Qué estado fue el último en ratificar los Artículos?",
+    "options": [
+      "Delaware",
+      "Maryland",
+      "Nueva York",
+      "Virginia"
+    ],
+    "correctIndex": 1,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "Maryland ratificó los Artículos de la Confederación a principios de 1781, cuando Virginia aceptó ceder sus reclamaciones al oeste. Así entraron en vigor, casi cuatro años después de ser aprobados.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-estado-envio-delegados-convencion",
+    "text": "¿Qué estado no envió delegados a la Convención de 1787?",
+    "options": [
+      "Georgia",
+      "Rhode Island",
+      "Nueva York",
+      "Virginia"
+    ],
+    "correctIndex": 1,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "Rhode Island no envió delegados a la Convención de Filadelfia, que comenzó el 25 de mayo de 1787 para revisar los Artículos de la Confederación.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-fue-predecesor-inmediato-galvez",
+    "text": "¿Quién fue el predecesor inmediato de Gálvez en Luisiana?",
+    "options": [
+      "Alejandro O'Reilly",
+      "Antonio de Ulloa",
+      "Luis de Córdova",
+      "Luis de Unzaga"
+    ],
+    "correctIndex": 3,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "Luis de Unzaga gobernó Luisiana antes de Gálvez y fue de los primeros en dar ayuda secreta a los rebeldes, como armas y pólvora, a través del Misisipi.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-llamo-segunda-batalla-saratoga",
+    "text": "¿Cómo se llamó la segunda batalla de Saratoga, de octubre?",
+    "options": [
+      "Germantown",
+      "Freeman's Farm",
+      "Brandywine",
+      "Bemis Heights"
+    ],
+    "correctIndex": 3,
+    "category": "Historia y Geografía",
+    "difficulty": "difícil",
+    "explanation": "La batalla de Bemis Heights, el 7 de octubre de 1777, fue el combate decisivo de la campaña de Saratoga. Benedict Arnold lideró un ataque contra los británicos.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-copias-hoja-dunlap-conservan",
+    "text": "¿Cuántas copias de la hoja de Dunlap se conservan hoy?",
+    "options": [
+      "26",
+      "54",
+      "8",
+      "200"
+    ],
+    "correctIndex": 0,
+    "category": "Historia y Geografía",
+    "difficulty": "muy difícil",
+    "explanation": "Se imprimieron unas 200 copias en la primera edición, pero hoy solo se conocen 26, una de ellas en los Archivos Nacionales de Estados Unidos.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-represento-cornwallis-ceremonia-rendicion",
+    "text": "¿Quién representó a Cornwallis en la ceremonia de rendición?",
+    "options": [
+      "Charles O'Hara",
+      "Henry Clinton",
+      "Banastre Tarleton",
+      "Thomas Graves"
+    ],
+    "correctIndex": 0,
+    "category": "Historia y Geografía",
+    "difficulty": "muy difícil",
+    "explanation": "Cornwallis alegó estar enfermo y mandó en su lugar a su segundo, el brigadier Charles O'Hara. Este ofreció la espada a Rochambeau y luego a Washington, que lo remitió a Benjamin Lincoln.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-fecha-salieron-nueva-york",
+    "text": "¿En qué fecha salieron de Nueva York los últimos británicos?",
+    "options": [
+      "4 de julio de 1784",
+      "25 de noviembre de 1783",
+      "3 de septiembre de 1783",
+      "19 de octubre de 1781"
+    ],
+    "correctIndex": 1,
+    "category": "Historia y Geografía",
+    "difficulty": "muy difícil",
+    "explanation": "El 25 de noviembre de 1783, llamado Día de la Evacuación, los últimos soldados británicos dejaron Nueva York, su último bastión, y Washington entró en la ciudad con sus tropas.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-mandaba-britanicos-nueva-york",
+    "text": "¿Quién mandaba a los británicos en Nueva York en 1781?",
+    "options": [
+      "Guy Carleton",
+      "Thomas Gage",
+      "Henry Clinton",
+      "William Howe"
+    ],
+    "correctIndex": 2,
+    "category": "Historia y Geografía",
+    "difficulty": "muy difícil",
+    "explanation": "Sir Henry Clinton era el comandante en jefe británico en Norteamérica cuando Cornwallis quedó atrapado en Yorktown. Guy Carleton lo sustituyó en 1782.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-reinos-firmaron-versalles-paz",
+    "text": "¿Qué reinos firmaron en Versalles la paz con Gran Bretaña?",
+    "options": [
+      "Francia y Prusia",
+      "Francia y España",
+      "España y Portugal",
+      "Francia y Rusia"
+    ],
+    "correctIndex": 1,
+    "category": "Historia y Geografía",
+    "difficulty": "muy difícil",
+    "explanation": "El 3 de septiembre de 1783, el mismo día del Tratado de París, Gran Bretaña firmó en Versalles sendos tratados con Francia y con España, que recuperó Menorca y Florida.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-dia-febrero-1778-firmo",
+    "text": "¿Qué día de febrero de 1778 se firmó la alianza con Francia?",
+    "options": [
+      "6 de febrero",
+      "28 de febrero",
+      "2 de febrero",
+      "17 de febrero"
+    ],
+    "correctIndex": 0,
+    "category": "Historia y Geografía",
+    "difficulty": "muy difícil",
+    "explanation": "Franklin, Silas Deane y Arthur Lee firmaron en París, el 6 de febrero de 1778, el Tratado de Alianza y el de Amistad y Comercio con Francia, representada por Gérard.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-firmante-nacido-inglaterra-representaba",
+    "text": "¿Qué firmante nacido en Inglaterra representaba a Georgia?",
+    "options": [
+      "Button Gwinnett",
+      "Thomas Heyward",
+      "George Walton",
+      "Lyman Hall"
+    ],
+    "correctIndex": 0,
+    "category": "Historia y Geografía",
+    "difficulty": "muy difícil",
+    "explanation": "Button Gwinnett nació en Inglaterra y firmó por Georgia. De los 56 firmantes, ocho habían nacido fuera de las colonias americanas.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  },
+  {
+    "id": "hist-firmo-declaracion-justo-despues",
+    "text": "¿Quién firmó la Declaración justo después de John Hancock?",
+    "options": [
+      "Samuel Adams",
+      "Thomas Jefferson",
+      "Benjamin Franklin",
+      "Josiah Bartlett"
+    ],
+    "correctIndex": 3,
+    "category": "Historia y Geografía",
+    "difficulty": "muy difícil",
+    "explanation": "Josiah Bartlett, de New Hampshire, fue el primer delegado en votar a favor de la independencia y el segundo en firmar, tras Hancock.",
+    "source": "la_independencia_de_los_estados_unidos.json",
+    "createdAt": "2026-12-02T16:32:24Z",
+    "status": "active"
+  }
+]
