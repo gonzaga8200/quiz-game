@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.33.0](https://github.com/gonzaga8200/quiz-game/compare/v0.32.0...v0.33.0) (2026-12-02)
+
+
+### Features
+
+* **questions:** add 120 questions on chemistry, Spanish television and American sports ([#98](https://github.com/gonzaga8200/quiz-game/issues/98)) ([e14669c](https://github.com/gonzaga8200/quiz-game/commit/e14669c2ccbe101cb6a8055b084bfe68ce1605c7))
+
 ## [0.32.0](https://github.com/gonzaga8200/quiz-game/compare/v0.31.0...v0.32.0) (2026-12-02)
 
 
