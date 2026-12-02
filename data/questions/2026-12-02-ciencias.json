@@ -1,0 +1,699 @@
+[
+  {
+    "id": "cien-simbolo-quimico-oxigeno",
+    "text": "¿Qué símbolo químico tiene el oxígeno?",
+    "options": [
+      "Ox",
+      "O",
+      "Or",
+      "Os"
+    ],
+    "correctIndex": 1,
+    "category": "Ciencias",
+    "difficulty": "muy fácil",
+    "explanation": "El símbolo del oxígeno es O, una sola letra mayúscula. Es el elemento que respiramos para vivir y uno de los dos que forman el agua junto con el hidrógeno.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-gas-necesitan-respirar-personas",
+    "text": "¿Qué gas necesitan respirar las personas para vivir?",
+    "options": [
+      "Helio",
+      "Oxígeno",
+      "Argón",
+      "Neón"
+    ],
+    "correctIndex": 1,
+    "category": "Ciencias",
+    "difficulty": "muy fácil",
+    "explanation": "Las personas necesitamos oxígeno, que pasa de los pulmones a la sangre y permite obtener energía en las células. Supone en torno al 21 % del aire que respiramos.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-elemento-quimico-ligero-todos",
+    "text": "¿Qué elemento químico es el más ligero de todos?",
+    "options": [
+      "Hidrógeno",
+      "Oxígeno",
+      "Litio",
+      "Helio"
+    ],
+    "correctIndex": 0,
+    "category": "Ciencias",
+    "difficulty": "muy fácil",
+    "explanation": "El hidrógeno es el elemento más ligero y ocupa el primer lugar de la tabla periódica, con número atómico 1. El helio, que ocupa el segundo lugar, es algo más pesado.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-ordena-tabla-periodica",
+    "text": "¿Qué se ordena en la tabla periódica?",
+    "options": [
+      "Los planetas del sistema solar",
+      "Los minerales de las rocas",
+      "Los elementos químicos",
+      "Las vitaminas de los alimentos"
+    ],
+    "correctIndex": 2,
+    "category": "Ciencias",
+    "difficulty": "muy fácil",
+    "explanation": "La tabla periódica ordena los elementos químicos según su número atómico y reúne en columnas los que tienen propiedades parecidas.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-simbolo-quimico-oro-2",
+    "text": "¿Qué símbolo químico tiene el oro?",
+    "options": [
+      "Ag",
+      "Au",
+      "Go",
+      "Or"
+    ],
+    "correctIndex": 1,
+    "category": "Ciencias",
+    "difficulty": "fácil",
+    "explanation": "El símbolo del oro es Au, que procede del nombre latino aurum. Por eso no se parece a la palabra «oro».",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-elemento-simbolo-na",
+    "text": "¿Qué elemento tiene el símbolo Na?",
+    "options": [
+      "Níquel",
+      "Nitrógeno",
+      "Sodio",
+      "Neón"
+    ],
+    "correctIndex": 2,
+    "category": "Ciencias",
+    "difficulty": "fácil",
+    "explanation": "Na es el símbolo del sodio y viene del latín moderno natrium. El nitrógeno es N, el níquel es Ni y el neón es Ne.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-elementos-hoy-tabla-periodica",
+    "text": "¿Cuántos elementos tiene hoy la tabla periódica?",
+    "options": [
+      "118",
+      "108",
+      "128",
+      "92"
+    ],
+    "correctIndex": 0,
+    "category": "Ciencias",
+    "difficulty": "fácil",
+    "explanation": "La tabla tiene 118 elementos, desde el hidrógeno hasta el oganesón. En 2016 se nombraron los últimos cuatro y se completó así la séptima fila.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-elemento-forma-diamante-grafito",
+    "text": "¿Qué elemento forma el diamante y el grafito?",
+    "options": [
+      "Azufre",
+      "Silicio",
+      "Calcio",
+      "Carbono"
+    ],
+    "correctIndex": 3,
+    "category": "Ciencias",
+    "difficulty": "fácil",
+    "explanation": "El diamante y el grafito están formados solo por carbono, pero con los átomos ordenados de manera distinta. Por eso son dos formas diferentes del mismo elemento.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-creo-primera-tabla-periodica",
+    "text": "¿Quién creó la primera tabla periódica en 1869?",
+    "options": [
+      "Antoine Lavoisier",
+      "John Dalton",
+      "Marie Curie",
+      "Dmitri Mendeléyev"
+    ],
+    "correctIndex": 3,
+    "category": "Ciencias",
+    "difficulty": "fácil",
+    "explanation": "Mendeléyev publicó en 1869 una tabla que ordenaba los elementos conocidos según su peso atómico. Dejó huecos para elementos que aún no se habían descubierto.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-familia-elementos-incluye-helio",
+    "text": "¿Qué familia de elementos incluye al helio y al neón?",
+    "options": [
+      "Tierras raras",
+      "Halógenos",
+      "Gases nobles",
+      "Metales alcalinos"
+    ],
+    "correctIndex": 2,
+    "category": "Ciencias",
+    "difficulty": "fácil",
+    "explanation": "El helio, el neón, el argón, el criptón, el xenón y el radón son los gases nobles. Son gases muy poco reactivos y cierran los seis primeros períodos de la tabla.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-elemento-simbolo",
+    "text": "¿Qué elemento tiene el símbolo K?",
+    "options": [
+      "Calcio",
+      "Criptón",
+      "Carbono",
+      "Potasio"
+    ],
+    "correctIndex": 3,
+    "category": "Ciencias",
+    "difficulty": "fácil",
+    "explanation": "K es el símbolo del potasio y viene del latín moderno kalium. El calcio es Ca, el criptón es Kr y el carbono es C.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-elemento-quimico-simboliza-pb",
+    "text": "¿Qué elemento químico se simboliza con Pb?",
+    "options": [
+      "Plomo",
+      "Platino",
+      "Plata",
+      "Fósforo"
+    ],
+    "correctIndex": 0,
+    "category": "Ciencias",
+    "difficulty": "fácil",
+    "explanation": "Pb procede del latín plumbum, el nombre del plomo. De esa misma palabra derivan «plomero» y «plomería», porque el plomo se usaba en las cañerías de agua.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-elemento-forma-sal-mesa",
+    "text": "¿Qué elemento forma la sal de mesa junto con el sodio?",
+    "options": [
+      "Cloro",
+      "Azufre",
+      "Nitrógeno",
+      "Fósforo"
+    ],
+    "correctIndex": 0,
+    "category": "Ciencias",
+    "difficulty": "fácil",
+    "explanation": "La sal de mesa es cloruro de sodio (NaCl): une el metal sodio con el cloro, un gas amarillo verdoso. Juntos forman un compuesto muy distinto de cada elemento por separado.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-gas-forma-mayor-parte-2",
+    "text": "¿Qué gas forma la mayor parte del aire que respiramos?",
+    "options": [
+      "Nitrógeno",
+      "Hidrógeno",
+      "Argón",
+      "Oxígeno"
+    ],
+    "correctIndex": 0,
+    "category": "Ciencias",
+    "difficulty": "fácil",
+    "explanation": "El nitrógeno supone cerca del 78 % del aire. El oxígeno, que respiramos para vivir, es el segundo gas más abundante, con alrededor de un 21 %.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-elemento-quimico-simboliza-cu",
+    "text": "¿Qué elemento químico se simboliza con Cu?",
+    "options": [
+      "Calcio",
+      "Cobalto",
+      "Cobre",
+      "Cromo"
+    ],
+    "correctIndex": 2,
+    "category": "Ciencias",
+    "difficulty": "fácil",
+    "explanation": "Cu procede del latín cuprum, nombre del cobre. Es un metal rojizo muy buen conductor de la electricidad, usado en cables.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-numero-atomico-elemento-igual",
+    "text": "El número atómico de un elemento es igual a sus...",
+    "options": [
+      "isótopos",
+      "protones",
+      "moléculas",
+      "neutrones"
+    ],
+    "correctIndex": 1,
+    "category": "Ciencias",
+    "difficulty": "medio",
+    "explanation": "El número atómico indica cuántos protones hay en el núcleo de cada átomo del elemento. Es lo que identifica a cada elemento y ordena la tabla periódica actual.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-demostro-numero-atomico-ordena",
+    "text": "¿Quién demostró que el número atómico ordena la tabla?",
+    "options": [
+      "Niels Bohr",
+      "Dmitri Mendeléyev",
+      "Henry Moseley",
+      "Ernest Rutherford"
+    ],
+    "correctIndex": 2,
+    "category": "Ciencias",
+    "difficulty": "medio",
+    "explanation": "Henry Moseley estudió en 1913 los rayos X de los elementos y comprobó que su frecuencia depende del número atómico. Así se resolvieron inversiones del orden por peso.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-elemento-predijo-mendeleyev-eka",
+    "text": "¿Qué elemento predijo Mendeléyev como «eka-aluminio»?",
+    "options": [
+      "Escandio",
+      "Galio",
+      "Germanio",
+      "Tecnecio"
+    ],
+    "correctIndex": 1,
+    "category": "Ciencias",
+    "difficulty": "medio",
+    "explanation": "Mendeléyev describió en 1871 el eka-aluminio, un elemento aún desconocido bajo el aluminio. Se descubrió en 1875 con el nombre de galio y encajó con sus predicciones.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-significa-oxigeno-origen-griego",
+    "text": "¿Qué significa «oxígeno» en su origen griego?",
+    "options": [
+      "Productor de aire",
+      "Generador de fuego",
+      "Dador de vida",
+      "Formador de ácidos"
+    ],
+    "correctIndex": 3,
+    "category": "Ciencias",
+    "difficulty": "medio",
+    "explanation": "Lavoisier lo bautizó oxígeno, «formador de ácidos» en griego, porque creía que estaba presente en todos los ácidos. Hoy sabemos que no era así.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-elemento-detecto-sol-antes",
+    "text": "¿Qué elemento se detectó en el Sol antes que en la Tierra?",
+    "options": [
+      "Neón",
+      "Radón",
+      "Argón",
+      "Helio"
+    ],
+    "correctIndex": 3,
+    "category": "Ciencias",
+    "difficulty": "medio",
+    "explanation": "En 1868 Janssen y Lockyer vieron en el espectro solar una línea amarilla desconocida y la atribuyeron al helio, por el griego helios, «sol». Fue el primer elemento hallado fuera de la Tierra.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-constante-indica-particulas-mol",
+    "text": "¿Qué constante indica las partículas que hay en un mol?",
+    "options": [
+      "Constante de Faraday",
+      "Constante de Avogadro",
+      "Constante de Planck",
+      "Constante de Boltzmann"
+    ],
+    "correctIndex": 1,
+    "category": "Ciencias",
+    "difficulty": "medio",
+    "explanation": "La constante de Avogadro indica cuántas partículas hay en un mol de sustancia. Desde 2019 su valor es exacto por definición, y no una medida experimental.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-metal-abundante-corteza-terrestre",
+    "text": "¿Qué metal es el más abundante en la corteza terrestre?",
+    "options": [
+      "Hierro",
+      "Aluminio",
+      "Sodio",
+      "Calcio"
+    ],
+    "correctIndex": 1,
+    "category": "Ciencias",
+    "difficulty": "medio",
+    "explanation": "El aluminio representa cerca del 8 % de la masa de la corteza terrestre y es el metal más abundante. El hierro es el segundo metal, con un 5 % aproximadamente.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-idioma-viene-simbolo-wolframio",
+    "text": "¿De qué idioma viene el símbolo W del wolframio?",
+    "options": [
+      "Francés",
+      "Alemán",
+      "Latín",
+      "Griego"
+    ],
+    "correctIndex": 1,
+    "category": "Ciencias",
+    "difficulty": "medio",
+    "explanation": "La W procede de «Wolfram», nombre alemán del mineral wolframita. Por eso este metal se llama wolframio en español y tungsteno en inglés.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-halogeno-liquido-temperatura-ambiente",
+    "text": "¿Qué halógeno es líquido a temperatura ambiente?",
+    "options": [
+      "Cloro",
+      "Bromo",
+      "Yodo",
+      "Flúor"
+    ],
+    "correctIndex": 1,
+    "category": "Ciencias",
+    "difficulty": "medio",
+    "explanation": "El bromo es un líquido pardo rojizo que se evapora con facilidad. Es, junto con el mercurio, uno de los dos únicos elementos líquidos a temperatura ambiente.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-metal-funde-mano-30",
+    "text": "¿Qué metal se funde en la mano, a unos 30 °C?",
+    "options": [
+      "Galio",
+      "Zinc",
+      "Cobre",
+      "Plomo"
+    ],
+    "correctIndex": 0,
+    "category": "Ciencias",
+    "difficulty": "medio",
+    "explanation": "El galio funde a 29,76 °C, menos que la temperatura corporal, por lo que se derrite en la mano. Es una broma clásica de laboratorio con cucharillas de galio.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-elementos-forman-lantanidos",
+    "text": "¿Cuántos elementos forman los lantánidos?",
+    "options": [
+      "14",
+      "10",
+      "18",
+      "15"
+    ],
+    "correctIndex": 3,
+    "category": "Ciencias",
+    "difficulty": "medio",
+    "explanation": "Los lantánidos son 15 elementos metálicos, del lantano (57) al lutecio (71). Suelen dibujarse en una fila aparte, debajo de la tabla principal.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-elemento-nombro-marie-curie",
+    "text": "¿Qué elemento nombró Marie Curie en honor a su patria?",
+    "options": [
+      "Polonio",
+      "Americio",
+      "Francio",
+      "Radio"
+    ],
+    "correctIndex": 0,
+    "category": "Ciencias",
+    "difficulty": "medio",
+    "explanation": "Marie Curie, nacida en Varsovia, llamó polonio al elemento que descubrió en 1898 en honor de Polonia. El radio, hallado poco después, es más radiactivo todavía.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-grupos-tabla-periodica-moderna",
+    "text": "¿Cuántos grupos tiene la tabla periódica moderna?",
+    "options": [
+      "8",
+      "32",
+      "16",
+      "18"
+    ],
+    "correctIndex": 3,
+    "category": "Ciencias",
+    "difficulty": "medio",
+    "explanation": "La convención internacional numera las columnas, o grupos, del 1 al 18, desde los metales alcalinos hasta los gases nobles. Las filas, o períodos, son siete.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-elemento-predijo-mendeleyev-eka-2",
+    "text": "¿Qué elemento predijo Mendeléyev como «eka-silicio»?",
+    "options": [
+      "Germanio",
+      "Escandio",
+      "Estaño",
+      "Galio"
+    ],
+    "correctIndex": 0,
+    "category": "Ciencias",
+    "difficulty": "difícil",
+    "explanation": "El eka-silicio de Mendeléyev, situado bajo el silicio, resultó ser el germanio, descubierto en 1886. Sus propiedades coincidían muy bien con las que había anticipado.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-elemento-descubrio-andres-manuel",
+    "text": "¿Qué elemento descubrió Andrés Manuel del Río en 1801?",
+    "options": [
+      "Vanadio",
+      "Wolframio",
+      "Platino",
+      "Cromo"
+    ],
+    "correctIndex": 0,
+    "category": "Ciencias",
+    "difficulty": "difícil",
+    "explanation": "El químico madrileño Andrés Manuel del Río halló en México, en 1801, el elemento 23, que llamó eritronio. Hoy se llama vanadio.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-apellido-tenian-hermanos-aislaron",
+    "text": "¿Qué apellido tenían los hermanos que aislaron el wolframio?",
+    "options": [
+      "Aguirre",
+      "Calatrava",
+      "Elhuyar",
+      "Gálvez"
+    ],
+    "correctIndex": 2,
+    "category": "Ciencias",
+    "difficulty": "difícil",
+    "explanation": "Juan José y Fausto Elhuyar, químicos riojanos, aislaron el wolframio en 1783 en el Real Seminario de Bergara, a partir del mineral wolframita.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-metal-describio-antonio-ulloa",
+    "text": "¿Qué metal describió Antonio de Ulloa en el siglo XVIII?",
+    "options": [
+      "Wolframio",
+      "Plata",
+      "Vanadio",
+      "Platino"
+    ],
+    "correctIndex": 3,
+    "category": "Ciencias",
+    "difficulty": "difícil",
+    "explanation": "Antonio de Ulloa describió el platino en 1748, tras su viaje por la actual Colombia. Fue una de las primeras descripciones europeas de este metal.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-elemento-simbolo-sb",
+    "text": "¿Qué elemento tiene el símbolo Sb?",
+    "options": [
+      "Selenio",
+      "Azufre",
+      "Estroncio",
+      "Antimonio"
+    ],
+    "correctIndex": 3,
+    "category": "Ciencias",
+    "difficulty": "difícil",
+    "explanation": "Sb viene del latín stibium, nombre de la estibina, el mineral del que se extrae el antimonio. Es uno de los símbolos que no coinciden con el nombre español.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-palabra-origina-simbolo-hg",
+    "text": "¿Qué palabra origina el símbolo Hg del mercurio?",
+    "options": [
+      "Plumbum",
+      "Argentum",
+      "Hydrargyrum",
+      "Stannum"
+    ],
+    "correctIndex": 2,
+    "category": "Ciencias",
+    "difficulty": "difícil",
+    "explanation": "Hg procede de hydrargyrum, voz de origen griego que significa «plata líquida». Argentum es la plata, plumbum el plomo y stannum el estaño.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-elemento-115-honra-region",
+    "text": "¿Qué elemento 115 honra a la región de Moscú?",
+    "options": [
+      "Teneso",
+      "Nihonio",
+      "Moscovio",
+      "Oganesón"
+    ],
+    "correctIndex": 2,
+    "category": "Ciencias",
+    "difficulty": "difícil",
+    "explanation": "En 2016 la IUPAC aprobó el nombre moscovio (Mc) para el elemento 115, en honor de la región de Moscú, sede del instituto de Dubná donde se obtuvo.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-pais-da-nombre-nihonio",
+    "text": "¿Qué país da nombre al nihonio, el elemento 113?",
+    "options": [
+      "Rusia",
+      "Corea",
+      "Japón",
+      "China"
+    ],
+    "correctIndex": 2,
+    "category": "Ciencias",
+    "difficulty": "difícil",
+    "explanation": "Nihonio viene de «Nihon», una forma de decir Japón en japonés. El elemento 113 fue obtenido por un equipo del centro RIKEN y se nombró en 2016.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-particulas-define-mol-exactamente",
+    "text": "¿Cuántas partículas define el mol exactamente desde 2019?",
+    "options": [
+      "6,26070150 × 10²³",
+      "6,02214076 × 10²³",
+      "6,02214076 × 10²²",
+      "1,60217663 × 10²³"
+    ],
+    "correctIndex": 1,
+    "category": "Ciencias",
+    "difficulty": "difícil",
+    "explanation": "Desde la revisión del SI de 2019, el mol contiene exactamente 6,02214076 × 10²³ entidades elementales. Ese valor numérico es el de la constante de Avogadro.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-elemento-predijo-mendeleyev-eka-3",
+    "text": "¿Qué elemento predijo Mendeléyev como «eka-boro»?",
+    "options": [
+      "Galio",
+      "Germanio",
+      "Tecnecio",
+      "Escandio"
+    ],
+    "correctIndex": 3,
+    "category": "Ciencias",
+    "difficulty": "muy difícil",
+    "explanation": "El eka-boro de Mendeléyev, situado bajo el boro, se descubrió en 1879 con el nombre de escandio. Junto al galio y al germanio, confirmó el valor de la tabla periódica.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-numero-atomico-cobalto",
+    "text": "¿Qué número atómico tiene el cobalto?",
+    "options": [
+      "27",
+      "28",
+      "26",
+      "29"
+    ],
+    "correctIndex": 0,
+    "category": "Ciencias",
+    "difficulty": "muy difícil",
+    "explanation": "El cobalto ocupa el puesto 27 de la tabla y el níquel el 28, aunque el cobalto tiene algo más de masa. Lo que ordena la tabla es el número atómico, no la masa.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-logro-primera-transmutacion-nuclear",
+    "text": "¿Quién logró la primera transmutación nuclear en 1919?",
+    "options": [
+      "Ernest Rutherford",
+      "Henry Moseley",
+      "Niels Bohr",
+      "James Chadwick"
+    ],
+    "correctIndex": 0,
+    "category": "Ciencias",
+    "difficulty": "muy difícil",
+    "explanation": "En 1919 Ernest Rutherford bombardeó nitrógeno con partículas alfa y obtuvo núcleos de hidrógeno, los futuros protones. Fue la primera transmutación artificial de un elemento.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cien-elementos-incluia-tabla-mendeleyev",
+    "text": "¿Cuántos elementos incluía la tabla de Mendeléyev en 1869?",
+    "options": [
+      "56",
+      "92",
+      "70",
+      "63"
+    ],
+    "correctIndex": 3,
+    "category": "Ciencias",
+    "difficulty": "muy difícil",
+    "explanation": "La primera tabla de Mendeléyev, de 1869, organizaba los 63 elementos conocidos entonces según su peso atómico. Hoy se conocen 118.",
+    "source": "quimica_y_tabla_periodica.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  }
+]
