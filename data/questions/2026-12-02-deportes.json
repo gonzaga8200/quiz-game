@@ -1,0 +1,495 @@
+[
+  {
+    "id": "dep-deporte-juega-puck-sobre",
+    "text": "¿Qué deporte se juega con un puck sobre el hielo?",
+    "options": [
+      "Hockey sobre hielo",
+      "Patinaje artístico",
+      "Patinaje de velocidad",
+      "Curling sobre hielo"
+    ],
+    "correctIndex": 0,
+    "category": "Deportes",
+    "difficulty": "muy fácil",
+    "explanation": "En el hockey sobre hielo dos equipos usan palos para llevar el puck, un disco de caucho, hasta la portería rival. La NHL es su liga profesional de referencia.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-puntos-da-triple-nba",
+    "text": "¿Cuántos puntos da un triple en la NBA?",
+    "options": [
+      "Tres puntos",
+      "Dos puntos",
+      "Un punto",
+      "Cuatro puntos"
+    ],
+    "correctIndex": 0,
+    "category": "Deportes",
+    "difficulty": "muy fácil",
+    "explanation": "Una canasta lanzada desde detrás de la línea de tres puntos vale tres puntos. Las canastas normales valen dos y los tiros libres, uno.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-golpea-pelota-beisbol",
+    "text": "¿Con qué se golpea la pelota en el béisbol?",
+    "options": [
+      "Con un palo curvo",
+      "Con una raqueta",
+      "Con un bate",
+      "Con una pala"
+    ],
+    "correctIndex": 2,
+    "category": "Deportes",
+    "difficulty": "muy fácil",
+    "explanation": "El bateador intenta golpear con un bate, normalmente de madera, la pelota que lanza el pícher, para después correr por las bases.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-forma-balon-futbol-americano",
+    "text": "¿Qué forma tiene el balón del fútbol americano?",
+    "options": [
+      "Redonda",
+      "Hexagonal",
+      "Ovalada",
+      "Cuadrada"
+    ],
+    "correctIndex": 2,
+    "category": "Deportes",
+    "difficulty": "muy fácil",
+    "explanation": "El balón de la NFL es ovalado y alargado, con las puntas afiladas. Esa forma facilita lanzarlo en espiral con la mano.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-deporte-hace-mate-dunk",
+    "text": "¿En qué deporte se hace un mate o «dunk»?",
+    "options": [
+      "Béisbol profesional",
+      "Hockey sobre hielo",
+      "Baloncesto",
+      "Fútbol americano"
+    ],
+    "correctIndex": 2,
+    "category": "Deportes",
+    "difficulty": "muy fácil",
+    "explanation": "El mate o dunk consiste en meter el balón con una o dos manos directamente por la canasta. Es una de las jugadas más espectaculares de la NBA.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-strikes-eliminan-bateador-beisbol",
+    "text": "¿Cuántos strikes eliminan a un bateador en béisbol?",
+    "options": [
+      "Dos strikes",
+      "Tres strikes",
+      "Cinco strikes",
+      "Cuatro strikes"
+    ],
+    "correctIndex": 1,
+    "category": "Deportes",
+    "difficulty": "muy fácil",
+    "explanation": "Cuando el bateador acumula tres strikes, es decir, tres lanzamientos válidos que no consigue batear, queda eliminado. Es lo que se llama ponche o strikeout.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-llama-gran-final-nfl",
+    "text": "¿Cómo se llama la gran final de la NFL?",
+    "options": [
+      "NBA Finals",
+      "Super Bowl",
+      "World Series",
+      "Stanley Cup"
+    ],
+    "correctIndex": 1,
+    "category": "Deportes",
+    "difficulty": "muy fácil",
+    "explanation": "La Super Bowl enfrenta cada año a los campeones de las conferencias AFC y NFC. Es el evento deportivo más visto de Estados Unidos.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-animal-da-nombre-chicago",
+    "text": "¿Qué animal da nombre a los Chicago Bulls de la NBA?",
+    "options": [
+      "Un tigre",
+      "Un lobo",
+      "Un oso",
+      "Un toro"
+    ],
+    "correctIndex": 3,
+    "category": "Deportes",
+    "difficulty": "muy fácil",
+    "explanation": "Bulls significa toros en inglés y el escudo de la franquicia muestra la cabeza de un toro rojo. Los osos, en cambio, son los Chicago Bears de la NFL.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-equipo-gano-primera-super",
+    "text": "¿Qué equipo ganó la primera Super Bowl, en 1967?",
+    "options": [
+      "Green Bay Packers",
+      "Kansas City Chiefs",
+      "New York Jets",
+      "Dallas Cowboys"
+    ],
+    "correctIndex": 0,
+    "category": "Deportes",
+    "difficulty": "fácil",
+    "explanation": "Los Green Bay Packers de Vince Lombardi vencieron 35-10 a los Kansas City Chiefs el 15 de enero de 1967 en Los Ángeles. Bart Starr fue el MVP.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-super-bowls-gano-tom",
+    "text": "¿Cuántas Super Bowls ganó Tom Brady como jugador?",
+    "options": [
+      "Siete",
+      "Cuatro",
+      "Cinco",
+      "Seis"
+    ],
+    "correctIndex": 0,
+    "category": "Deportes",
+    "difficulty": "fácil",
+    "explanation": "Tom Brady ganó siete Super Bowls, seis con los Patriots y una con los Buccaneers, y es el jugador con más anillos de la historia de la NFL.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-franquicia-nba-titulos",
+    "text": "¿Qué franquicia de la NBA tiene más títulos?",
+    "options": [
+      "Los Angeles Lakers",
+      "Golden State Warriors",
+      "Chicago Bulls",
+      "Boston Celtics"
+    ],
+    "correctIndex": 3,
+    "category": "Deportes",
+    "difficulty": "fácil",
+    "explanation": "Los Boston Celtics ganaron su 18.º anillo en 2024 y superaron a los Lakers, que tienen 17, en el récord de campeonatos de la NBA.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-maximo-goleador-historia-nhl",
+    "text": "¿Quién es el máximo goleador de la historia de la NHL?",
+    "options": [
+      "Wayne Gretzky",
+      "Alex Ovechkin",
+      "Mario Lemieux",
+      "Sidney Crosby"
+    ],
+    "correctIndex": 1,
+    "category": "Deportes",
+    "difficulty": "fácil",
+    "explanation": "Ovechkin superó el récord de 894 goles de Wayne Gretzky al marcar su gol 895 el 6 de abril de 2025, con los Capitals, ante los Islanders.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-numero-camiseta-usaba-wayne",
+    "text": "¿Qué número de camiseta usaba Wayne Gretzky?",
+    "options": [
+      "El 99",
+      "El 66",
+      "El 77",
+      "El 88"
+    ],
+    "correctIndex": 0,
+    "category": "Deportes",
+    "difficulty": "fácil",
+    "explanation": "Gretzky jugó con el 99 en Oilers, Kings, Blues y Rangers. Su número fue retirado en toda la NHL, por lo que ningún jugador vuelve a llevarlo.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-rompio-barrera-racial-beisbol",
+    "text": "¿Quién rompió la barrera racial del béisbol en 1947?",
+    "options": [
+      "Jackie Robinson",
+      "Babe Ruth",
+      "Willie Mays",
+      "Hank Aaron"
+    ],
+    "correctIndex": 0,
+    "category": "Deportes",
+    "difficulty": "fácil",
+    "explanation": "Jackie Robinson debutó con los Brooklyn Dodgers el 15 de abril de 1947. Su número 42 está retirado en todas las franquicias y cada 15 de abril todos lo lucen.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-equipo-beisbol-series-mundiales",
+    "text": "¿Qué equipo de béisbol tiene más Series Mundiales?",
+    "options": [
+      "St. Louis Cardinals",
+      "Boston Red Sox",
+      "New York Yankees",
+      "Los Angeles Dodgers"
+    ],
+    "correctIndex": 2,
+    "category": "Deportes",
+    "difficulty": "fácil",
+    "explanation": "Los New York Yankees han ganado 27 Series Mundiales, récord de la MLB y de las grandes ligas norteamericanas. Los Cardinals son segundos con 11.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-nombre-lleva-trofeo-super",
+    "text": "¿Qué nombre lleva el trofeo de la Super Bowl?",
+    "options": [
+      "Trofeo Lamar Hunt",
+      "Trofeo George Halas",
+      "Trofeo Pete Rozelle",
+      "Trofeo Vince Lombardi"
+    ],
+    "correctIndex": 3,
+    "category": "Deportes",
+    "difficulty": "medio",
+    "explanation": "Lleva el nombre de Vince Lombardi, entrenador de los Packers, desde su muerte en 1970. Los trofeos Halas y Lamar Hunt son de las finales de conferencia.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-equipo-nhl-ha-ganado",
+    "text": "¿Qué equipo de la NHL ha ganado más Stanley Cups?",
+    "options": [
+      "Detroit Red Wings",
+      "Montreal Canadiens",
+      "Boston Bruins",
+      "Toronto Maple Leafs"
+    ],
+    "correctIndex": 1,
+    "category": "Deportes",
+    "difficulty": "medio",
+    "explanation": "Los Montreal Canadiens suman 24 Copas Stanley, incluida una anterior a la NHL, y su última llegó en 1993. Es el equipo más laureado de la liga.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-supero-kareem-maximo-anotador",
+    "text": "¿Quién superó a Kareem como máximo anotador de la NBA?",
+    "options": [
+      "Kobe Bryant",
+      "Karl Malone",
+      "LeBron James",
+      "Michael Jordan"
+    ],
+    "correctIndex": 2,
+    "category": "Deportes",
+    "difficulty": "medio",
+    "explanation": "LeBron James superó en febrero de 2023 los 38.387 puntos de Kareem Abdul-Jabbar y fue después el primer jugador en pasar de los 40.000 en la NBA.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-jonrones-hizo-barry-bonds",
+    "text": "¿Cuántos jonrones hizo Barry Bonds en su récord de 2001?",
+    "options": [
+      "70",
+      "73",
+      "66",
+      "61"
+    ],
+    "correctIndex": 1,
+    "category": "Deportes",
+    "difficulty": "medio",
+    "explanation": "Barry Bonds conectó 73 jonrones en 2001 con los Giants, superando los 70 de Mark McGwire en 1998. También lidera la carrera con 762.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-partidos-seguidos-jugo-cal",
+    "text": "¿Cuántos partidos seguidos jugó Cal Ripken Jr.?",
+    "options": [
+      "3.562",
+      "2.632",
+      "2.130",
+      "1.992"
+    ],
+    "correctIndex": 1,
+    "category": "Deportes",
+    "difficulty": "medio",
+    "explanation": "Cal Ripken Jr. jugó 2.632 partidos consecutivos con los Orioles entre 1982 y 1998. En 1995 superó los 2.130 de Lou Gehrig, hasta entonces la marca.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-record-yardas-recepcion-nfl",
+    "text": "¿Quién tiene el récord de yardas de recepción en la NFL?",
+    "options": [
+      "Larry Fitzgerald",
+      "Randy Moss",
+      "Jerry Rice",
+      "Terrell Owens"
+    ],
+    "correctIndex": 2,
+    "category": "Deportes",
+    "difficulty": "medio",
+    "explanation": "Jerry Rice acumuló 22.895 yardas de recepción entre 1985 y 2004. Larry Fitzgerald, segundo con 17.492, queda a más de 5.000 yardas.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-jugo-wilt-chamberlain-partido",
+    "text": "¿Dónde jugó Wilt Chamberlain su partido de 100 puntos?",
+    "options": [
+      "Boston, Massachusetts",
+      "Nueva York, Nueva York",
+      "Filadelfia, Pensilvania",
+      "Hershey, Pensilvania"
+    ],
+    "correctIndex": 3,
+    "category": "Deportes",
+    "difficulty": "difícil",
+    "explanation": "El partido, un Warriors-Knicks (169-147), se disputó en el Hershey Sports Arena, en Hershey (Pensilvania), el 2 de marzo de 1962.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-puntos-gretzky-carrera-nhl",
+    "text": "¿Cuántos puntos tiene Gretzky en su carrera en la NHL?",
+    "options": [
+      "2.223",
+      "1.963",
+      "2.405",
+      "2.857"
+    ],
+    "correctIndex": 3,
+    "category": "Deportes",
+    "difficulty": "difícil",
+    "explanation": "Gretzky sumó 894 goles y 1.963 asistencias en temporada regular, es decir, 2.857 puntos. Es la marca absoluta de la NHL y su récord más inalcanzable.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-ponches-logro-nolan-ryan",
+    "text": "¿Cuántos ponches logró Nolan Ryan en su carrera?",
+    "options": [
+      "4.875",
+      "5.714",
+      "4.672",
+      "4.136"
+    ],
+    "correctIndex": 1,
+    "category": "Deportes",
+    "difficulty": "difícil",
+    "explanation": "Nolan Ryan terminó con 5.714 ponches, récord de la MLB. Randy Johnson es segundo con 4.875, es decir, 839 menos. Ryan lanzó además siete juegos sin hit.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-franquicia-ha-jugado-super",
+    "text": "¿Qué franquicia ha jugado más Super Bowls?",
+    "options": [
+      "New England Patriots",
+      "Dallas Cowboys",
+      "Pittsburgh Steelers",
+      "Denver Broncos"
+    ],
+    "correctIndex": 0,
+    "category": "Deportes",
+    "difficulty": "difícil",
+    "explanation": "Los Patriots han disputado 12 Super Bowls, récord absoluto. Ningún otro equipo pasa de ocho presencias en la gran final de la NFL.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-ano-dono-lord-stanley",
+    "text": "¿En qué año donó Lord Stanley la Copa Stanley?",
+    "options": [
+      "1917",
+      "1893",
+      "1909",
+      "1892"
+    ],
+    "correctIndex": 3,
+    "category": "Deportes",
+    "difficulty": "difícil",
+    "explanation": "Lord Stanley, gobernador general de Canadá, encargó en 1892 el trofeo, que se entregó por primera vez en 1893. La NHL no se fundó hasta 1917.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-anoto-61-puntos-partido",
+    "text": "¿Quién anotó 61 puntos en un partido de Finales de la NBA?",
+    "options": [
+      "Elgin Baylor",
+      "Jerry West",
+      "Rick Barry",
+      "Bob Pettit"
+    ],
+    "correctIndex": 0,
+    "category": "Deportes",
+    "difficulty": "muy difícil",
+    "explanation": "Elgin Baylor anotó 61 puntos en el quinto partido de las Finales de 1962 contra los Celtics, el récord de puntos en un partido de Finales de la NBA.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-ha-marcado-goles-finales",
+    "text": "¿Quién ha marcado más goles en Finales de Stanley Cup?",
+    "options": [
+      "Jean Béliveau",
+      "Wayne Gretzky",
+      "Maurice Richard",
+      "Gordie Howe"
+    ],
+    "correctIndex": 2,
+    "category": "Deportes",
+    "difficulty": "muy difícil",
+    "explanation": "Maurice Richard marcó 34 goles en Finales de la Copa Stanley. Béliveau lidera en puntos de Final (62) y Gretzky en asistencias (35).",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "dep-bases-robo-rickey-henderson",
+    "text": "¿Cuántas bases robó Rickey Henderson en su carrera?",
+    "options": [
+      "897",
+      "938",
+      "1.106",
+      "1.406"
+    ],
+    "correctIndex": 3,
+    "category": "Deportes",
+    "difficulty": "muy difícil",
+    "explanation": "Rickey Henderson robó 1.406 bases, récord de la MLB. En 1991 superó las 938 de Lou Brock, que eran la marca anterior.",
+    "source": "deporte_americano_nfl_nba_nhl_y_mlb.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  }
+]

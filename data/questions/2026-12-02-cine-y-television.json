@@ -1,0 +1,852 @@
+[
+  {
+    "id": "cine-significan-siglas-tve",
+    "text": "¿Qué significan las siglas TVE?",
+    "options": [
+      "Televisión Europea",
+      "Televisión Española",
+      "Televisión Especial",
+      "Televisión Escolar"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "muy fácil",
+    "explanation": "TVE significa Televisión Española. Es la cadena pública de España y forma parte de RTVE, la corporación que también gestiona Radio Nacional.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-aparato-usa-ver-television",
+    "text": "¿Qué aparato se usa para ver la televisión?",
+    "options": [
+      "El teléfono",
+      "La radio",
+      "La nevera",
+      "El televisor"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "muy fácil",
+    "explanation": "El televisor recibe la señal de las cadenas y la convierte en imagen y sonido. En los primeros años eran grandes, caros y poco habituales en las casas.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-programa-tele-cuenta-noticias",
+    "text": "¿Qué programa de la tele cuenta las noticias del día?",
+    "options": [
+      "El concurso",
+      "El telediario",
+      "El dibujo",
+      "La serie"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "muy fácil",
+    "explanation": "El telediario es el programa informativo que resume las noticias del día. Cada cadena tiene los suyos, normalmente a mediodía y por la noche.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-estos-nombres-cadena-television",
+    "text": "¿Cuál de estos nombres es una cadena de televisión?",
+    "options": [
+      "Telecinco",
+      "Los 40",
+      "Cadena SER",
+      "Radio Nacional"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "muy fácil",
+    "explanation": "Telecinco es una cadena de televisión privada. Radio Nacional, Cadena SER y Los 40, en cambio, son emisoras de radio y no emiten imágenes.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-llama-segundo-canal-television",
+    "text": "¿Cómo se llama el segundo canal de la televisión pública?",
+    "options": [
+      "La 3",
+      "La 4",
+      "La 2",
+      "La 5"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "muy fácil",
+    "explanation": "La 2 es el segundo canal de la televisión pública española, junto a La 1. Suele programar documentales y cultura.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-pone-tejado-recibir-senal",
+    "text": "¿Qué se pone en el tejado para recibir la señal de la tele?",
+    "options": [
+      "Un altavoz",
+      "Una antena",
+      "Una cortina",
+      "Un enchufe"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "muy fácil",
+    "explanation": "La antena del tejado capta las ondas que emite la cadena y las lleva hasta el televisor. Antes de la tele digital era imprescindible orientarla bien.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-veian-imagenes-tele-espanola",
+    "text": "¿Cómo se veían las imágenes de la tele española al empezar?",
+    "options": [
+      "En blanco y negro",
+      "En colores vivos",
+      "En alta definición",
+      "En imagen 3D"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "muy fácil",
+    "explanation": "Las primeras emisiones de la televisión española eran en blanco y negro. El color tardó años en llegar y convivió un tiempo con las imágenes sin color.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-usa-cambiar-canal-sin",
+    "text": "¿Qué se usa para cambiar de canal sin levantarse?",
+    "options": [
+      "Un altavoz grande",
+      "Un cable especial",
+      "Un mando a distancia",
+      "Un enchufe doble"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "muy fácil",
+    "explanation": "El mando a distancia permite cambiar de canal y subir el volumen desde el sofá. Antes de que existiera, había que levantarse y girar un botón del televisor.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-llama-numero-personas-ve",
+    "text": "¿Cómo se llama el número de personas que ve un programa?",
+    "options": [
+      "Emisión",
+      "Tarifa",
+      "Audiencia",
+      "Frecuencia"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "muy fácil",
+    "explanation": "La audiencia mide cuánta gente ve un programa. Las cadenas la vigilan con atención porque de ella depende cuánto cobran por la publicidad.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-llaman-anuncios-salen-entre",
+    "text": "¿Cómo se llaman los anuncios que salen entre programas?",
+    "options": [
+      "Publicidad",
+      "Concursos",
+      "Dibujos",
+      "Telediario"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "muy fácil",
+    "explanation": "La publicidad son los anuncios que se emiten entre programas o durante ellos. Gracias a ella se financian las cadenas privadas y, en parte, las públicas.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-concurso-tve-tenia-ruperta",
+    "text": "¿Qué concurso de TVE tenía a Ruperta como personaje?",
+    "options": [
+      "Saber y ganar",
+      "Pasapalabra",
+      "El gran prix",
+      "Un, dos, tres"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Ruperta fue una de las figuras más recordadas de Un, dos, tres... responda otra vez, el concurso familiar de TVE que se emitía los viernes por la noche.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-serie-1981-salia-personaje",
+    "text": "¿En qué serie de 1981 salía el personaje de Chanquete?",
+    "options": [
+      "Curro Jiménez",
+      "Farmacia de guardia",
+      "Los Serrano",
+      "Verano azul"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Chanquete es uno de los personajes de Verano azul, la serie de Antonio Mercero para TVE. Su muerte conmovió a toda una generación de espectadores.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-serie-tve-cuenta-vida",
+    "text": "¿Qué serie de TVE cuenta la vida de los Alcántara?",
+    "options": [
+      "Los Serrano",
+      "Cuéntame cómo pasó",
+      "Médico de familia",
+      "Farmacia de guardia"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Cuéntame cómo pasó sigue a una familia humilde de emigrantes manchegos en Madrid y repasa la historia reciente de España a través de ella.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-reality-casa-vigilada-estreno",
+    "text": "¿Qué reality de casa vigilada estrenó Telecinco en 2000?",
+    "options": [
+      "Tu cara me suena",
+      "Operación Triunfo",
+      "Gran Hermano",
+      "MasterChef"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Gran Hermano encerraba a un grupo de anónimos en una casa vigilada por cámaras. Fue el primer gran reality de la tele española y marcó a las cadenas durante años.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-plataforma-series-llego-espana",
+    "text": "¿Qué plataforma de series llegó a España en octubre de 2015?",
+    "options": [
+      "Paramount+",
+      "Netflix",
+      "Apple TV+",
+      "Disney+"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Netflix desembarcó en España en octubre de 2015 y abrió la etapa del streaming. Disney+, Apple TV+ y Paramount+ llegaron después, varios años más tarde.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-programa-tve-presentaban-payasos",
+    "text": "¿Qué programa de TVE presentaban Los payasos de la tele?",
+    "options": [
+      "La gran feria de TVE",
+      "El gran teatro de TVE",
+      "El gran circo de TVE",
+      "La gran carpa de TVE"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Los payasos de la tele debutaron en TVE con El gran circo de TVE, un espacio infantil que acompañó a varias generaciones de niños.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-apodo-torre-rtve-torrespana",
+    "text": "¿Qué apodo tiene la torre de RTVE, Torrespaña, en Madrid?",
+    "options": [
+      "El Pirulí",
+      "La Aguja",
+      "El Cohete",
+      "La Antorcha"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Torrespaña es conocida popularmente como el Pirulí por su forma alargada, que recuerda a un caramelo. Es una de las imágenes más reconocibles del horizonte de Madrid.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-siglas-television-digital-usamos",
+    "text": "¿Qué siglas tiene la televisión digital que usamos hoy?",
+    "options": [
+      "TDC",
+      "TVD",
+      "TDT",
+      "TGT"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "TDT significa televisión digital terrestre. Sustituyó a la televisión analógica y permite emitir varios canales por la misma frecuencia con mejor calidad de imagen.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-programa-academia-cantantes-estreno",
+    "text": "¿Qué programa con Academia de cantantes estrenó TVE?",
+    "options": [
+      "Gran Hermano",
+      "Un, dos, tres",
+      "La Bola de Cristal",
+      "Operación Triunfo"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Operación Triunfo reunía a jóvenes aspirantes a cantantes en una Academia, donde ensayaban y competían cada semana. Fue un fenómeno social de la tele española.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-cadena-autonomica-emite-sobre",
+    "text": "¿Qué cadena autonómica emite sobre todo en catalán?",
+    "options": [
+      "TV3",
+      "ETB 1",
+      "TVG",
+      "Canal Sur"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "TV3 es la televisión pública de Cataluña y emite en catalán. ETB lo hace en euskera, TVG en gallego y Canal Sur, en Andalucía, en castellano.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-ano-empezo-tve-emisiones",
+    "text": "¿En qué año empezó TVE sus emisiones regulares?",
+    "options": [
+      "1956",
+      "1946",
+      "1961",
+      "1951"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "TVE comenzó sus emisiones regulares el 28 de octubre de 1956, tras varios años de pruebas técnicas. Al principio la señal solo llegaba a unos pocos televisores de Madrid.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-estaban-madrid-primeros-estudios",
+    "text": "¿Dónde estaban en Madrid los primeros estudios de TVE?",
+    "options": [
+      "Paseo de la Habana",
+      "Calle de Alcalá",
+      "Calle de Serrano",
+      "Paseo del Prado"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Los primeros estudios de TVE ocupaban un chalé reformado del Paseo de la Habana, en Madrid. El garaje se habilitó como plató y apenas tenía aislamiento acústico.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-trabajo-hizo-mariano-medina",
+    "text": "¿Qué trabajo hizo Mariano Medina en la televisión?",
+    "options": [
+      "Presentador de concursos",
+      "Locutor deportivo",
+      "Hombre del tiempo",
+      "Director de cine"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Mariano Medina fue el primer hombre del tiempo de TVE. Debutó a los pocos días de empezar las emisiones y dio la previsión meteorológica durante 28 años.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-creo-concurso-dos-tres",
+    "text": "¿Quién creó el concurso Un, dos, tres... responda otra vez?",
+    "options": [
+      "Valerio Lazarov",
+      "Chicho Ibáñez Serrador",
+      "Jesús Hermida",
+      "Antonio Mercero"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Narciso «Chicho» Ibáñez Serrador, uruguayo llegado a España en 1963, creó el concurso, que se estrenó en TVE en 1972 y duró más de tres décadas.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-gano-eurovision-1968",
+    "text": "¿Quién ganó Eurovisión 1968 con «La, la, la»?",
+    "options": [
+      "Salomé",
+      "Karina",
+      "Massiel",
+      "Rocío Dúrcal"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Massiel ganó Eurovisión en 1968 en el Royal Albert Hall de Londres. Sustituyó a Serrat, que quería cantar la canción en catalán y TVE no lo aceptó.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-banda-emitia-segundo-canal",
+    "text": "¿En qué banda emitía el segundo canal de TVE?",
+    "options": [
+      "VHF",
+      "UHF",
+      "FM",
+      "AM"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "El segundo canal nació como Segunda Cadena y emitía en UHF, por eso se le llamó popularmente «el UHF». La primera cadena utilizaba la banda VHF.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-ano-apago-television-analogica",
+    "text": "¿En qué año se apagó la televisión analógica en España?",
+    "options": [
+      "2015",
+      "2010",
+      "2007",
+      "2012"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "El apagón analógico se completó en abril de 2010, tras adelantar la fecha prevista de 2012. Desde entonces solo se puede ver la televisión en abierto por TDT.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-ganadora-ot-fue-eurovision",
+    "text": "¿Qué ganadora de OT 1 fue a Eurovisión en 2002?",
+    "options": [
+      "Chenoa",
+      "Natalia",
+      "Mimi",
+      "Rosa López"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Rosa López ganó la primera edición de Operación Triunfo y representó a España en Eurovisión 2002.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-cantante-presentaba-programa-bola",
+    "text": "¿Qué cantante presentaba el programa La Bola de Cristal?",
+    "options": [
+      "Ana Belén",
+      "Rocío Jurado",
+      "Marta Sánchez",
+      "Alaska"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Alaska presentó La Bola de Cristal, el programa infantil y juvenil de TVE creado por Lolo Rico, que se emitió entre 1984 y 1988.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-cadena-rompio-monopolio-tve",
+    "text": "¿Qué cadena rompió el monopolio de TVE en 1990?",
+    "options": [
+      "La Sexta",
+      "Antena 3",
+      "Telecinco",
+      "Cuatro"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Antena 3 inició sus emisiones regulares el 25 de enero de 1990 y puso fin a más de treinta años de monopolio de la televisión pública.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-llamo-primera-serie-espanola",
+    "text": "¿Cómo se llamó la primera serie española de TVE?",
+    "options": [
+      "Los Tele-Martínez",
+      "Los Tele-Rodríguez",
+      "Los Tele-Gómez",
+      "Los Tele-López"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "Los Tele-Rodríguez se estrenó en 1957, pocos meses después de empezar las emisiones. Fue una comedia familiar y la primera serie de ficción de la tele española.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-programa-semanal-veterano-tve",
+    "text": "¿Cuál es el programa semanal más veterano de TVE?",
+    "options": [
+      "Crónicas",
+      "Informe Semanal",
+      "Documentos TV",
+      "En portada"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "Informe Semanal debutó el 31 de marzo de 1973. Es el programa más antiguo de la televisión española después del Telediario.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-evento-inauguro-piruli-1982",
+    "text": "¿Para qué evento se inauguró el Pirulí en 1982?",
+    "options": [
+      "Las elecciones generales",
+      "El Mundial de fútbol",
+      "La visita del Papa",
+      "Los Juegos Olímpicos"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "Torrespaña se levantó con prisa para distribuir la señal del Mundial de España 82 y se inauguró el 7 de junio de ese año.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-ano-aprobo-ley-television",
+    "text": "¿En qué año se aprobó la Ley de Televisión Privada?",
+    "options": [
+      "1988",
+      "1990",
+      "1984",
+      "1986"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "La Ley 10/1988, aprobada el 3 de mayo de 1988, permitió la creación de las primeras cadenas privadas. Los canales empezaron a emitir en 1990.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-cadena-privada-pago-empezo",
+    "text": "¿Qué cadena privada de pago empezó a emitir en 1990?",
+    "options": [
+      "Cuatro",
+      "Telecinco",
+      "La Sexta",
+      "Canal+"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "Canal+ emitió desde septiembre de 1990 como canal de pago, aunque estaba obligado a ofrecer seis horas diarias en abierto.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-cadena-fusiono-telecinco-2010",
+    "text": "¿Con qué cadena se fusionó Telecinco en 2010?",
+    "options": [
+      "Cuatro",
+      "Canal+",
+      "Antena 3",
+      "La Sexta"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "Telecinco absorbió a Cuatro en 2010 y dio lugar a Mediaset España. La Comisión de Competencia aprobó la fusión con condiciones.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-serie-terror-creo-ibanez",
+    "text": "¿Qué serie de terror creó Ibáñez Serrador para TVE?",
+    "options": [
+      "Cuentos para no dormir",
+      "La casa del terror",
+      "Misterio en la noche",
+      "Historias para no dormir"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "Historias para no dormir fue una serie de terror antológica. Narciso Ibáñez Serrador presentaba la mayoría de los episodios al estilo de Hitchcock.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-presento-dos-tres-1982",
+    "text": "¿Quién presentó Un, dos, tres de 1982 a 1988?",
+    "options": [
+      "Mayra Gómez Kemp",
+      "Ana Obregón",
+      "Mercedes Milá",
+      "Concha Velasco"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "Mayra Gómez Kemp tomó el relevo de Kiko Ledgard en 1982 y fue la primera mujer en presentar un concurso en España. Lo condujo hasta 1988.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-ciudad-estaban-estudios-miramar",
+    "text": "¿En qué ciudad estaban los estudios de Miramar de TVE?",
+    "options": [
+      "Barcelona",
+      "Valencia",
+      "Sevilla",
+      "Bilbao"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "Los estudios de Miramar se instalaron en un antiguo hotel de Montjuïc, en Barcelona. Desde allí se emitió Club Miramar, el primer programa hecho fuera de Madrid.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-cadena-autonomica-fue-primera",
+    "text": "¿Qué cadena autonómica fue la primera en emitir en España?",
+    "options": [
+      "Canal Sur",
+      "TVG",
+      "ETB",
+      "TV3"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "Euskal Telebista empezó con emisiones de prueba el 31 de diciembre de 1982 y emite en euskera. TV3, TVG y Canal Sur llegaron después.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-partido-fue-primera-retransmision",
+    "text": "¿Qué partido fue la primera retransmisión exterior de TVE?",
+    "options": [
+      "Valencia–Athletic",
+      "Sevilla–Betis",
+      "Real Madrid–Barcelona",
+      "Atlético–Real Madrid"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "muy difícil",
+    "explanation": "El 27 de abril de 1958 TVE emitió el Atlético–Real Madrid desde el Metropolitano, su primera retransmisión fuera del estudio. El primer Clásico televisado llegó en 1959.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-presento-primer-informativo-antena",
+    "text": "¿Quién presentó el primer informativo de Antena 3?",
+    "options": [
+      "Jesús Hermida",
+      "Luis Mariñas",
+      "Manuel Campo Vidal",
+      "José María Carrascal"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "muy difícil",
+    "explanation": "El informativo con el que arrancaron las emisiones regulares de Antena 3, en enero de 1990, lo presentó el periodista José María Carrascal.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-presidente-ee-uu-visito",
+    "text": "¿Qué presidente de EE. UU. visitó España en 1959?",
+    "options": [
+      "John F. Kennedy",
+      "Harry Truman",
+      "Dwight Eisenhower",
+      "Richard Nixon"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "muy difícil",
+    "explanation": "TVE emitió por la red de Eurovisión, el 21 de diciembre de 1959, la llegada a Madrid de Dwight Eisenhower, la primera visita de un presidente estadounidense.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-veces-ha-ganado-espana",
+    "text": "¿Cuántas veces ha ganado España el festival de Eurovisión?",
+    "options": [
+      "Tres",
+      "Una",
+      "Dos",
+      "Cuatro"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "muy difícil",
+    "explanation": "España ganó Eurovisión en 1968 con Massiel y repitió en 1969, año en que el festival se celebró en Madrid, y no ha vuelto a ganarlo.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-productora-creo-operacion-triunfo",
+    "text": "¿Qué productora creó Operación Triunfo?",
+    "options": [
+      "Zeppelin",
+      "Boomerang TV",
+      "Gestmusic",
+      "Globomedia"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "muy difícil",
+    "explanation": "Operación Triunfo fue creación de Toni Cruz y Josep Maria Mainat, fundadores de Gestmusic. Zeppelin produjo Gran Hermano y Globomedia, Médico de familia.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-dia-2000-estreno-gran",
+    "text": "¿Qué día de 2000 se estrenó Gran Hermano en Telecinco?",
+    "options": [
+      "23 de septiembre",
+      "23 de abril",
+      "23 de enero",
+      "3 de abril"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "muy difícil",
+    "explanation": "Gran Hermano se estrenó el 23 de abril de 2000 en Telecinco, con Mercedes Milá al frente, y llevó la telerrealidad a la televisión española.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-temporadas-tuvo-cuentame-paso",
+    "text": "¿Cuántas temporadas tuvo Cuéntame cómo pasó en La 1?",
+    "options": [
+      "19",
+      "21",
+      "25",
+      "23"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "muy difícil",
+    "explanation": "Cuéntame cómo pasó se estrenó en La 1 el 13 de septiembre de 2001 y terminó en 2023, tras veintitrés temporadas, una de las series más largas de TVE.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-fue-precio-minimo-netflix",
+    "text": "¿Cuál fue el precio mínimo de Netflix al llegar a España?",
+    "options": [
+      "7,99 euros",
+      "5,99 euros",
+      "9,99 euros",
+      "11,99 euros"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "muy difícil",
+    "explanation": "Al llegar el 20 de octubre de 2015, Netflix ofrecía tres planes, el más barato a 7,99 euros al mes y el de 4K a 11,99 euros.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-dos-grupos-tv-privada",
+    "text": "¿Qué dos grupos de TV privada nacieron de las fusiones?",
+    "options": [
+      "Mediaset y Atresmedia",
+      "Atresmedia y Vocento",
+      "Prisa y Mediapro",
+      "Mediaset y Prisa"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "muy difícil",
+    "explanation": "La absorción de Cuatro por Telecinco (2010) y de La Sexta por Antena 3 (2012) formó Mediaset España y Atresmedia, un duopolio en la televisión privada.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-ley-1983-permitio-televisiones",
+    "text": "¿Qué ley de 1983 permitió las televisiones autonómicas?",
+    "options": [
+      "Ley del Cuarto Canal",
+      "Ley de Televisión Regional",
+      "Ley del Canal Autonómico",
+      "Ley del Tercer Canal"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "muy difícil",
+    "explanation": "La Ley del Tercer Canal, de 1983, dio cobertura legal a las televisiones públicas de las comunidades autónomas, que ya habían empezado a emitir.",
+    "source": "historia_de_la_television_en_espana.json",
+    "createdAt": "2026-12-02T22:10:58Z",
+    "status": "active"
+  }
+]
