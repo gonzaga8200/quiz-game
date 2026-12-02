@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.32.0](https://github.com/gonzaga8200/quiz-game/compare/v0.31.0...v0.32.0) (2026-12-02)
+
+
+### Features
+
+* **questions:** add 100 Historia y Geografía questions on the independence of the United States ([#96](https://github.com/gonzaga8200/quiz-game/issues/96)) ([303932a](https://github.com/gonzaga8200/quiz-game/commit/303932a43fdb0078c24363c8eda13dc062269b3c))
+
 ## [0.31.0](https://github.com/gonzaga8200/quiz-game/compare/v0.30.0...v0.31.0) (2026-11-27)
 
 
