@@ -1,0 +1,342 @@
+[
+  {
+    "id": "cine-escribio-novela-orgullo-prejuicio",
+    "text": "¿Quién escribió la novela Orgullo y prejuicio?",
+    "options": [
+      "George Eliot",
+      "Jane Austen",
+      "Mary Shelley",
+      "Emily Brontë"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "muy fácil",
+    "explanation": "Jane Austen publicó Orgullo y prejuicio en 1813. Es una comedia de costumbres sobre el matrimonio y las clases sociales en la Inglaterra rural, con muchas adaptaciones.",
+    "source": "orgullo_y_prejuicio_la_novela_y_sus_adaptaciones.json",
+    "createdAt": "2026-12-07T00:44:44Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-llama-protagonista-orgullo-prejuicio",
+    "text": "¿Cómo se llama la protagonista de Orgullo y prejuicio?",
+    "options": [
+      "Charlotte Lucas",
+      "Lydia Bennet",
+      "Elizabeth Bennet",
+      "Jane Bennet"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "muy fácil",
+    "explanation": "Elizabeth Bennet es la segunda de las cinco hermanas. Es lista, ingeniosa e independiente, y su relación con Darcy es el hilo central de la novela.",
+    "source": "orgullo_y_prejuicio_la_novela_y_sus_adaptaciones.json",
+    "createdAt": "2026-12-07T00:44:44Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-hermanas-bennet-orgullo-prejuicio",
+    "text": "¿Cuántas hermanas Bennet hay en Orgullo y prejuicio?",
+    "options": [
+      "Cinco",
+      "Seis",
+      "Cuatro",
+      "Tres"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "muy fácil",
+    "explanation": "Son Jane, Elizabeth, Mary, Kitty y Lydia. Como la finca pasará a un primo varón, la señora Bennet quiere casarlas cuanto antes con hombres ricos.",
+    "source": "orgullo_y_prejuicio_la_novela_y_sus_adaptaciones.json",
+    "createdAt": "2026-12-07T00:44:44Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-casa-elizabeth-bennet-final",
+    "text": "¿Con quién se casa Elizabeth Bennet al final de la novela?",
+    "options": [
+      "Con el señor Bingley",
+      "Con el señor Darcy",
+      "Con el señor Wickham",
+      "Con el señor Collins"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "muy fácil",
+    "explanation": "Elizabeth se casa con Darcy. Primero lo rechaza por orgulloso, pero cambia de opinión al conocer su verdadero carácter y sus actos generosos.",
+    "source": "orgullo_y_prejuicio_la_novela_y_sus_adaptaciones.json",
+    "createdAt": "2026-12-07T00:44:44Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actriz-interpreta-elizabeth-pelicula",
+    "text": "¿Qué actriz interpreta a Elizabeth en la película de 2005?",
+    "options": [
+      "Anne Hathaway",
+      "Keira Knightley",
+      "Natalie Portman",
+      "Emma Watson"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "muy fácil",
+    "explanation": "Keira Knightley interpreta a Elizabeth Bennet junto a Matthew Macfadyen como Darcy. Por este papel logró, con 20 años, una nominación al Óscar a mejor actriz.",
+    "source": "orgullo_y_prejuicio_la_novela_y_sus_adaptaciones.json",
+    "createdAt": "2026-12-07T00:44:44Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-llama-casa-familia-bennet",
+    "text": "¿Cómo se llama la casa de la familia Bennet?",
+    "options": [
+      "Longbourn",
+      "Netherfield",
+      "Rosings",
+      "Pemberley"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Los Bennet viven en Longbourn, en Hertfordshire. Netherfield es la casa que alquila Bingley, Pemberley es la finca de Darcy y Rosings, la de lady Catherine.",
+    "source": "orgullo_y_prejuicio_la_novela_y_sus_adaptaciones.json",
+    "createdAt": "2026-12-07T00:44:44Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-desprecia-darcy-baile-meryton",
+    "text": "¿A quién desprecia Darcy en el baile de Meryton?",
+    "options": [
+      "A Jane",
+      "A Charlotte",
+      "A Lydia",
+      "A Elizabeth"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "En el baile de Meryton, Darcy rechaza bailar con Elizabeth y comenta que es pasable, pero no lo bastante guapa para tentarlo. Ella lo oye y lo toma por antipático.",
+    "source": "orgullo_y_prejuicio_la_novela_y_sus_adaptaciones.json",
+    "createdAt": "2026-12-07T00:44:44Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-responde-elizabeth-primera-declaracion",
+    "text": "¿Cómo responde Elizabeth a la primera declaración de Darcy?",
+    "options": [
+      "Le pide más tiempo",
+      "Lo acepta enseguida",
+      "No le contesta",
+      "Lo rechaza con dureza"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Elizabeth lo rechaza con dureza: le reprocha haber separado a Bingley y Jane, su trato a Wickham y su forma ofensiva de declararse.",
+    "source": "orgullo_y_prejuicio_la_novela_y_sus_adaptaciones.json",
+    "createdAt": "2026-12-07T00:44:44Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-hermana-bennet-fuga-senor",
+    "text": "¿Qué hermana Bennet se fuga con el señor Wickham?",
+    "options": [
+      "Kitty",
+      "Mary",
+      "Lydia",
+      "Jane"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Lydia, la menor, se fuga con Wickham a Londres. Su imprudencia amenaza la reputación de toda la familia, hasta que se arregla el matrimonio.",
+    "source": "orgullo_y_prejuicio_la_novela_y_sus_adaptaciones.json",
+    "createdAt": "2026-12-07T00:44:44Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-amigo-rico-darcy-enamora",
+    "text": "¿Quién es el amigo rico de Darcy que se enamora de Jane?",
+    "options": [
+      "Coronel Fitzwilliam",
+      "William Collins",
+      "Charles Bingley",
+      "George Wickham"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Charles Bingley, amigo de Darcy, alquila Netherfield y se enamora de Jane en el baile de Meryton. Su carácter alegre contrasta con la reserva de Darcy.",
+    "source": "orgullo_y_prejuicio_la_novela_y_sus_adaptaciones.json",
+    "createdAt": "2026-12-07T00:44:44Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-dedica-senor-collins-primo",
+    "text": "¿A qué se dedica el señor Collins, primo de los Bennet?",
+    "options": [
+      "Es clérigo",
+      "Es militar",
+      "Es médico",
+      "Es abogado"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Collins es clérigo y protegido de lady Catherine de Bourgh. Es primo de los Bennet y heredará Longbourn; pide la mano de Elizabeth, que lo rechaza.",
+    "source": "orgullo_y_prejuicio_la_novela_y_sus_adaptaciones.json",
+    "createdAt": "2026-12-07T00:44:44Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-casa-charlotte-lucas-amiga",
+    "text": "¿Con quién se casa Charlotte Lucas, amiga de Elizabeth?",
+    "options": [
+      "Con el señor Collins",
+      "Con el señor Wickham",
+      "Con el coronel Fitzwilliam",
+      "Con el señor Hurst"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Charlotte acepta a Collins por conveniencia: no es joven ni tiene mucho dinero y busca seguridad económica más que amor.",
+    "source": "orgullo_y_prejuicio_la_novela_y_sus_adaptaciones.json",
+    "createdAt": "2026-12-07T00:44:44Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-intento-wickham-georgiana-hermana",
+    "text": "¿Qué intentó Wickham con Georgiana, la hermana de Darcy?",
+    "options": [
+      "Dejarla sola en Ramsgate",
+      "Fugarse con ella por su dote",
+      "Casarla con un amigo suyo",
+      "Robarle la herencia familiar"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Wickham intentó fugarse con Georgiana, que tenía 15 años, para quedarse con su dote y vengarse de Darcy. Darcy lo impidió y se lo cuenta a Elizabeth en una carta.",
+    "source": "orgullo_y_prejuicio_la_novela_y_sus_adaptaciones.json",
+    "createdAt": "2026-12-07T00:44:44Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-hace-darcy-secreto-familia",
+    "text": "¿Qué hace Darcy en secreto por la familia Bennet?",
+    "options": [
+      "Compra Longbourn al señor Collins",
+      "Paga la dote de Jane",
+      "Presta dinero al señor Bennet",
+      "Paga la boda de Lydia y Wickham"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Darcy localiza a Wickham y Lydia, paga las deudas de él y da una dote a ella para que se casen. Lo hace por Elizabeth y pide que no se sepa.",
+    "source": "orgullo_y_prejuicio_la_novela_y_sus_adaptaciones.json",
+    "createdAt": "2026-12-07T00:44:44Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-le-exige-lady-catherine",
+    "text": "¿Qué le exige lady Catherine a Elizabeth en Longbourn?",
+    "options": [
+      "Que no vuelva a Pemberley",
+      "Que se case con Collins",
+      "Que no se case con Darcy",
+      "Que deje la casa familiar"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Lady Catherine exige a Elizabeth que no se case con Darcy, porque quiere casarlo con su hija Anne. Elizabeth se niega a prometerlo.",
+    "source": "orgullo_y_prejuicio_la_novela_y_sus_adaptaciones.json",
+    "createdAt": "2026-12-07T00:44:44Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-dote-tenia-georgiana-hermana",
+    "text": "¿Qué dote tenía Georgiana, la hermana de Darcy?",
+    "options": [
+      "10.000 libras",
+      "50.000 libras",
+      "20.000 libras",
+      "30.000 libras"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "Georgiana tenía una dote de 30.000 libras, que Wickham quería quedarse al intentar fugarse con ella en Ramsgate. Darcy llegó a tiempo de impedirlo.",
+    "source": "orgullo_y_prejuicio_la_novela_y_sus_adaptaciones.json",
+    "createdAt": "2026-12-07T00:44:44Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-dirigio-pelicula-orgullo-prejuicio",
+    "text": "¿Quién dirigió la película Orgullo y prejuicio de 2005?",
+    "options": [
+      "Richard Eyre",
+      "Joe Wright",
+      "Mike Newell",
+      "Ang Lee"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "Joe Wright dirigió esta versión de 2005, su debut en el cine tras trabajar en televisión. Está protagonizada por Keira Knightley y Matthew Macfadyen.",
+    "source": "orgullo_y_prejuicio_la_novela_y_sus_adaptaciones.json",
+    "createdAt": "2026-12-07T00:44:44Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-episodios-miniserie-bbc-1995",
+    "text": "¿Cuántos episodios tiene la miniserie de la BBC de 1995?",
+    "options": [
+      "Seis",
+      "Cuatro",
+      "Cinco",
+      "Ocho"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "La miniserie de 1995 tiene seis episodios y se emitió en BBC1 desde el 24 de septiembre de ese año. Colin Firth y Jennifer Ehle la protagonizan.",
+    "source": "orgullo_y_prejuicio_la_novela_y_sus_adaptaciones.json",
+    "createdAt": "2026-12-07T00:44:44Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-nominaciones-oscar-tuvo-pelicula",
+    "text": "¿Cuántas nominaciones al Óscar tuvo la película de 2005?",
+    "options": [
+      "Dos",
+      "Siete",
+      "Cuatro",
+      "Seis"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "muy difícil",
+    "explanation": "La película obtuvo cuatro nominaciones en la 78.ª edición de los Óscar. Una fue la de mejor actriz para Keira Knightley, de 20 años.",
+    "source": "orgullo_y_prejuicio_la_novela_y_sus_adaptaciones.json",
+    "createdAt": "2026-12-07T00:44:44Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-adapto-guion-miniserie-bbc",
+    "text": "¿Quién adaptó el guion de la miniserie de la BBC de 1995?",
+    "options": [
+      "Julian Fellowes",
+      "Peter Morgan",
+      "Deborah Moggach",
+      "Andrew Davies"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "muy difícil",
+    "explanation": "Andrew Davies adaptó la novela para la BBC. Su versión de seis episodios se emitió en 1995 y tuvo mucho éxito de crítica y de público.",
+    "source": "orgullo_y_prejuicio_la_novela_y_sus_adaptaciones.json",
+    "createdAt": "2026-12-07T00:44:44Z",
+    "status": "active"
+  }
+]
