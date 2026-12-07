@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.34.0](https://github.com/gonzaga8200/quiz-game/compare/v0.33.0...v0.34.0) (2026-12-07)
+
+
+### Features
+
+* **questions:** add 20 Cine y televisión questions on Pride and Prejudice ([#100](https://github.com/gonzaga8200/quiz-game/issues/100)) ([0d8c2b6](https://github.com/gonzaga8200/quiz-game/commit/0d8c2b6a42b100b8c713d4911fb7662f2caf4547))
+
 ## [0.33.0](https://github.com/gonzaga8200/quiz-game/compare/v0.32.0...v0.33.0) (2026-12-02)
 
 
