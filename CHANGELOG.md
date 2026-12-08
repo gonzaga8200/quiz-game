@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.35.0](https://github.com/gonzaga8200/quiz-game/compare/v0.34.0...v0.35.0) (2026-12-08)
+
+
+### Features
+
+* **questions:** add 96 Cine y televisión questions on action, horror and comedy films ([#102](https://github.com/gonzaga8200/quiz-game/issues/102)) ([9b4fb6f](https://github.com/gonzaga8200/quiz-game/commit/9b4fb6f450afdfd2bb87e07cd2d8d3124231251d))
+
 ## [0.34.0](https://github.com/gonzaga8200/quiz-game/compare/v0.33.0...v0.34.0) (2026-12-07)
 
 
