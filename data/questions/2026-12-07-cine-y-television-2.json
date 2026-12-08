@@ -1,0 +1,1634 @@
+[
+  {
+    "id": "cine-ataca-banistas-pelicula-tiburon",
+    "text": "¿Qué ataca a los bañistas en la película «Tiburón»?",
+    "options": [
+      "Un pulpo gigante",
+      "Un cocodrilo gigante",
+      "Un tiburón blanco",
+      "Una orca enorme"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "muy fácil",
+    "explanation": "«Tiburón» (1975), de Steven Spielberg, enfrenta al jefe de policía Brody con un gran tiburón blanco que acecha la playa de la isla de Amity en pleno verano.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-llama-muneco-asesino-muneco",
+    "text": "¿Cómo se llama el muñeco asesino de «Muñeco diabólico»?",
+    "options": [
+      "Billy",
+      "Annabelle",
+      "Chucky",
+      "Brahms"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "muy fácil",
+    "explanation": "En «Muñeco diabólico» (1988), el alma del asesino Charles Lee Ray se traslada a un muñeco «Chicos Buenos» llamado Chucky, al que dio voz el actor Brad Dourif.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-nino-protagonista-solo-casa",
+    "text": "¿Quién es el niño protagonista de «Solo en casa»?",
+    "options": [
+      "Charlie Bucket",
+      "Kevin McCallister",
+      "Tom Sawyer",
+      "Marty McFly"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "muy fácil",
+    "explanation": "Kevin McCallister, interpretado por Macaulay Culkin, se queda solo en casa en Navidad y frena a dos ladrones con trampas caseras en la comedia de 1990.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-pelicula-fantasma-verde-slimer",
+    "text": "¿Qué película tiene al fantasma verde Slimer?",
+    "options": [
+      "Gremlins",
+      "Los Cazafantasmas",
+      "Poltergeist",
+      "Beetlejuice"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "muy fácil",
+    "explanation": "Slimer es el pequeño fantasma verde y glotón de «Los Cazafantasmas» (1984), la comedia de Ivan Reitman protagonizada por Bill Murray, Dan Aykroyd y Harold Ramis.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-arma-caracteristica-usa-indiana",
+    "text": "¿Qué arma característica usa Indiana Jones?",
+    "options": [
+      "Una espada",
+      "Un bumerán",
+      "Un látigo",
+      "Un hacha"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "muy fácil",
+    "explanation": "El arqueólogo aventurero que encarna Harrison Ford lleva siempre su látigo y su sombrero desde «En busca del arca perdida» (1981), de Steven Spielberg.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actor-dice-volvere-terminator",
+    "text": "¿Qué actor dice «Volveré» como el Terminator?",
+    "options": [
+      "Jean-Claude Van Damme",
+      "Sylvester Stallone",
+      "Arnold Schwarzenegger",
+      "Bruce Willis"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "muy fácil",
+    "explanation": "Arnold Schwarzenegger pronuncia «I'll be back» («Volveré») en «Terminator» (1984), de James Cameron, y la frase se convirtió en su seña de identidad durante la saga.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-numero-lleva-agente-secreto",
+    "text": "¿Qué número lleva el agente secreto James Bond?",
+    "options": [
+      "007",
+      "001",
+      "077",
+      "700"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "muy fácil",
+    "explanation": "El agente del MI6 creado por Ian Fleming lleva el número 007: el doble cero indica licencia para matar. Sean Connery lo estrenó en el cine en 1962.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actor-protagoniza-mascara-1994",
+    "text": "¿Qué actor protagoniza «La máscara» (1994)?",
+    "options": [
+      "Eddie Murphy",
+      "Jim Carrey",
+      "Mike Myers",
+      "Adam Sandler"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "muy fácil",
+    "explanation": "Jim Carrey interpreta a Stanley Ipkiss, un empleado tímido que se transforma en un alocado personaje verde al ponerse una máscara mágica, en la comedia de Chuck Russell.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actor-protagoniza-ocho-apellidos",
+    "text": "¿Qué actor protagoniza «Ocho apellidos vascos»?",
+    "options": [
+      "Dani Rovira",
+      "Javier Bardem",
+      "Santiago Segura",
+      "Antonio Banderas"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "muy fácil",
+    "explanation": "Dani Rovira da vida a Rafa, un sevillano que viaja a Euskadi por amor junto a Clara Lago, en la comedia de Emilio Martínez-Lázaro estrenada en 2014.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-coche-viaja-tiempo-regreso",
+    "text": "¿Qué coche viaja en el tiempo en «Regreso al futuro»?",
+    "options": [
+      "Un Mustang",
+      "Un Jaguar",
+      "Un Cadillac",
+      "Un DeLorean"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "muy fácil",
+    "explanation": "En «Regreso al futuro» (1985), de Robert Zemeckis, el doctor Emmett Brown convierte un DeLorean en máquina del tiempo que debe alcanzar las 88 millas por hora.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-dirigio-terminator-1984",
+    "text": "¿Quién dirigió «Terminator» (1984)?",
+    "options": [
+      "George Miller",
+      "James Cameron",
+      "Ridley Scott",
+      "Steven Spielberg"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "James Cameron dirigió «Terminator» (1984) y su secuela «Terminator 2: El juicio final» (1991); años después rodó «Titanic» (1997) y «Avatar» (2009).",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actor-john-mcclane-jungla",
+    "text": "¿Qué actor es John McClane en «La jungla de cristal»?",
+    "options": [
+      "Bruce Willis",
+      "Mel Gibson",
+      "Harrison Ford",
+      "Kurt Russell"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Bruce Willis interpreta al policía neoyorquino John McClane, que se enfrenta a unos terroristas en el rascacielos Nakatomi Plaza, en la película de acción de John McTiernan (1988).",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actor-interpreta-neo-matrix",
+    "text": "¿Qué actor interpreta a Neo en «Matrix»?",
+    "options": [
+      "Will Smith",
+      "Nicolas Cage",
+      "Keanu Reeves",
+      "Christian Bale"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Keanu Reeves es Neo, un hacker que descubre que vive en una simulación, en «Matrix» (1999), de las hermanas Wachowski; ganó cuatro Óscar técnicos, entre ellos efectos visuales y montaje.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-interpreta-soldado-john-rambo",
+    "text": "¿Quién interpreta al soldado John Rambo?",
+    "options": [
+      "Sylvester Stallone",
+      "Arnold Schwarzenegger",
+      "Dolph Lundgren",
+      "Chuck Norris"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Sylvester Stallone encarna al veterano de Vietnam John Rambo desde «Acorralado» (1982), adaptación de la novela «First Blood», de David Morrell.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-animal-john-wick-muere",
+    "text": "¿Qué animal de John Wick muere y desata su venganza?",
+    "options": [
+      "Un loro gris",
+      "Un gato siamés",
+      "Un pastor alemán",
+      "Un cachorro beagle"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "En «John Wick» (2014), unos gánsteres matan al cachorro beagle que le dejó su esposa fallecida y roban su Mustang, lo que despierta la venganza del sicario retirado.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-pelicula-estreno-james-bond",
+    "text": "¿Qué película estrenó a James Bond en el cine en 1962?",
+    "options": [
+      "Operación Trueno",
+      "Agente 007 contra el Dr. No",
+      "Solo se vive dos veces",
+      "Desde Rusia con amor"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Sean Connery debutó como Bond en «Agente 007 contra el Dr. No» (1962), de Terence Young, que inició la saga más longeva del cine de espías.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-llama-piloto-tom-cruise",
+    "text": "¿Cómo se llama el piloto de Tom Cruise en «Top Gun»?",
+    "options": [
+      "Goose",
+      "Viper",
+      "Iceman",
+      "Maverick"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Pete «Maverick» Mitchell es el piloto rebelde que Tom Cruise interpretó en «Top Gun» (1986) y retomó en «Top Gun: Maverick» (2022), dirigida por Joseph Kosinski.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-da-vida-hans-gruber",
+    "text": "¿Quién da vida a Hans Gruber en «La jungla de cristal»?",
+    "options": [
+      "Gary Oldman",
+      "Anthony Hopkins",
+      "Jeremy Irons",
+      "Alan Rickman"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Alan Rickman debutó en el cine como el terrorista Hans Gruber en «La jungla de cristal» (1988), ambientada en una Nochebuena en el rascacielos Nakatomi Plaza.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actor-hace-bueno-western",
+    "text": "¿Qué actor hace de «el bueno» en el wéstern de Leone?",
+    "options": [
+      "Charles Bronson",
+      "Eli Wallach",
+      "Clint Eastwood",
+      "Lee Van Cleef"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Clint Eastwood es Rubio, «el bueno»; Eli Wallach, Tuco «el feo», y Lee Van Cleef, Sentencia «el malo», en «El bueno, el feo y el malo» (1966), de Sergio Leone.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actor-espanol-protagoniza-mascara",
+    "text": "¿Qué actor español protagoniza «La máscara del Zorro»?",
+    "options": [
+      "Jordi Mollà",
+      "Tristán Ulloa",
+      "Javier Bardem",
+      "Antonio Banderas"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Antonio Banderas interpretó a Alejandro Murrieta, sucesor del primer Zorro (Anthony Hopkins), en «La máscara del Zorro» (1998), de Martin Campbell, con Catherine Zeta-Jones.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-estrella-marcial-protagoniza-operacion",
+    "text": "¿Qué estrella marcial protagoniza «Operación Dragón»?",
+    "options": [
+      "Chuck Norris",
+      "Jet Li",
+      "Jackie Chan",
+      "Bruce Lee"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Bruce Lee protagonizó «Operación Dragón» (1973), de Robert Clouse, y murió pocos días antes de su estreno. Es un hito del cine de artes marciales.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actriz-ripley-alien-octavo",
+    "text": "¿Qué actriz es Ripley en «Alien, el octavo pasajero»?",
+    "options": [
+      "Jamie Lee Curtis",
+      "Linda Hamilton",
+      "Sigourney Weaver",
+      "Demi Moore"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Sigourney Weaver interpreta a la oficial Ellen Ripley, que se enfrenta a un xenomorfo a bordo de la nave Nostromo en «Alien» (1979), de Ridley Scott.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-pelicula-nina-poseida-1973",
+    "text": "¿Cuál es la película de la niña poseída de 1973?",
+    "options": [
+      "Poltergeist",
+      "La profecía",
+      "El exorcista",
+      "La semilla del diablo"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "«El exorcista» (1973), de William Friedkin, cuenta la posesión de la niña Regan (Linda Blair) y el intento de dos sacerdotes de expulsar al demonio; marcó un hito del terror.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actor-jack-torrance-resplandor",
+    "text": "¿Qué actor es Jack Torrance en «El resplandor»?",
+    "options": [
+      "Jack Nicholson",
+      "Robert De Niro",
+      "Dustin Hoffman",
+      "Al Pacino"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Jack Nicholson es Jack Torrance, un escritor que enloquece como vigilante del hotel Overlook en «El resplandor» (1980), de Stanley Kubrick, basada en la novela de Stephen King.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-dirigio-psicosis-1960",
+    "text": "¿Quién dirigió «Psicosis» (1960)?",
+    "options": [
+      "Alfred Hitchcock",
+      "Brian De Palma",
+      "Stanley Kubrick",
+      "Roman Polanski"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Alfred Hitchcock dirigió «Psicosis» (1960), con Anthony Perkins como Norman Bates y Janet Leigh como Marion Crane; su escena de la ducha es una de las más famosas del cine.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-cinta-espanola-2007-cuenta",
+    "text": "¿Qué cinta española de 2007 cuenta un brote en un edificio?",
+    "options": [
+      "El orfanato",
+      "Los otros",
+      "Tesis",
+      "[REC]"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "«[REC]» (2007), de Jaume Balagueró y Paco Plaza, sigue a una reportera y un cámara atrapados en un edificio de Barcelona precintado por una infección; está rodada como metraje encontrado.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-dirigio-otros-nicole-kidman",
+    "text": "¿Quién dirigió «Los otros» con Nicole Kidman?",
+    "options": [
+      "Álex de la Iglesia",
+      "J. A. Bayona",
+      "Pedro Almodóvar",
+      "Alejandro Amenábar"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Alejandro Amenábar escribió y dirigió «Los otros» (2001), con Nicole Kidman en una mansión de la isla de Jersey en 1945; arrasó en los Goya con ocho premios.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-dirigio-laberinto-fauno",
+    "text": "¿Quién dirigió «El laberinto del fauno»?",
+    "options": [
+      "Álex de la Iglesia",
+      "Alejandro Amenábar",
+      "Alfonso Cuarón",
+      "Guillermo del Toro"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Guillermo del Toro dirigió «El laberinto del fauno» (2006), fábula oscura ambientada en la posguerra española; ganó tres Óscar: fotografía, dirección artística y maquillaje.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-ataca-suenos-guante-cuchillas",
+    "text": "¿Quién ataca en sueños con un guante de cuchillas?",
+    "options": [
+      "Michael Myers",
+      "Leatherface",
+      "Jason Voorhees",
+      "Freddy Krueger"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Freddy Krueger, con su guante de cuchillas e interpretado por Robert Englund, acecha a adolescentes en sus sueños en «Pesadilla en Elm Street» (1984), de Wes Craven.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-pelicula-coreana-zombis-ocurre",
+    "text": "¿Qué película coreana de zombis ocurre en un tren?",
+    "options": [
+      "Train to Busan",
+      "The Host",
+      "Oldboy",
+      "Burning"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "«Train to Busan» (2016), de Yeon Sang-ho, enfrenta a los pasajeros de un tren de alta velocidad con una epidemia zombi y se convirtió en un éxito mundial del terror coreano.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-llama-asesino-enmascarado-scream",
+    "text": "¿Cómo se llama el asesino enmascarado de «Scream»?",
+    "options": [
+      "Jigsaw",
+      "Ghostface",
+      "Candyman",
+      "Pinhead"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Ghostface es el asesino de la máscara blanca que acosa a Sidney Prescott (Neve Campbell) en «Scream» (1996), de Wes Craven, que renovó el slasher con humor y metacine.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-llama-payaso-it-stephen",
+    "text": "¿Cómo se llama el payaso de «It», de Stephen King?",
+    "options": [
+      "Chucky",
+      "Krusty",
+      "Joker",
+      "Pennywise"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Pennywise, el payaso bailarín, es el monstruo de «It», novela de Stephen King adaptada en 2017 por Andy Muschietti, con Bill Skarsgård en el papel.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-dirige-protagoniza-torrente",
+    "text": "¿Quién dirige y protagoniza «Torrente»?",
+    "options": [
+      "Santiago Segura",
+      "Dani Rovira",
+      "Álex de la Iglesia",
+      "Javier Cámara"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Santiago Segura escribió, dirigió e interpretó en 1998 al policía casposo José Luis Torrente; la saga creció con varias secuelas y se convirtió en un fenómeno de taquilla.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actor-disfraza-ninera-senora",
+    "text": "¿Qué actor se disfraza de niñera en «Señora Doubtfire»?",
+    "options": [
+      "Robin Williams",
+      "Steve Martin",
+      "Jim Carrey",
+      "Eddie Murphy"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Robin Williams se disfraza de una anciana niñera escocesa para estar cerca de sus hijos en «Señora Doubtfire» (1993), dirigida por Chris Columbus.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-dirigio-regreso-futuro",
+    "text": "¿Quién dirigió «Regreso al futuro»?",
+    "options": [
+      "John Hughes",
+      "Robert Zemeckis",
+      "Steven Spielberg",
+      "Chris Columbus"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Robert Zemeckis dirigió «Regreso al futuro» (1985), con Steven Spielberg como productor ejecutivo; la película dio lugar a dos secuelas y a una de las sagas más queridas.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actor-britanico-interpreta-mr",
+    "text": "¿Qué actor británico interpreta a Mr. Bean?",
+    "options": [
+      "Simon Pegg",
+      "Rowan Atkinson",
+      "Colin Firth",
+      "Hugh Grant"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Rowan Atkinson creó a Mr. Bean para la televisión británica en 1990 y lo llevó al cine en «Bean» (1997) y «Las vacaciones de Mr. Bean» (2007).",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-pelicula-repite-mismo-dia",
+    "text": "¿Qué película repite el mismo día con Bill Murray?",
+    "options": [
+      "Atrapado en el tiempo",
+      "Regreso al futuro",
+      "Un día de furia",
+      "El show de Truman"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "En «Atrapado en el tiempo» (1993), de Harold Ramis, el meteorólogo Phil Connors revive el mismo 2 de febrero en Punxsutawney, Pensilvania, hasta cambiar su actitud.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-grupo-comico-creo-vida",
+    "text": "¿Qué grupo cómico creó «La vida de Brian»?",
+    "options": [
+      "Gomaespuma",
+      "Les Luthiers",
+      "Faemino y Cansado",
+      "Monty Python"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Los Monty Python, con Graham Chapman, John Cleese y Eric Idle, firmaron «La vida de Brian» (1979), una sátira sobre un hombre confundido con el Mesías, dirigida por Terry Jones.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-comedia-2009-va-despedida",
+    "text": "¿Qué comedia de 2009 va de una despedida en Las Vegas?",
+    "options": [
+      "Algo pasa con Mary",
+      "Resacón en Las Vegas",
+      "Supersalidos",
+      "Policías de repuesto"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "«Resacón en Las Vegas» (2009), de Todd Phillips, reúne a Bradley Cooper, Ed Helms y Zach Galifianakis en una despedida de soltero que acaba en desastre.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-interpreta-barbie-pelicula-2023",
+    "text": "¿Quién interpreta a Barbie en la película de 2023?",
+    "options": [
+      "Florence Pugh",
+      "Emma Stone",
+      "Anya Taylor-Joy",
+      "Margot Robbie"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "fácil",
+    "explanation": "Margot Robbie protagoniza «Barbie» (2023), de Greta Gerwig, junto a Ryan Gosling como Ken; fue la película más taquillera del año, con unos 1.400 millones de dólares.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-oscar-gano-mad-max",
+    "text": "¿Cuántos Óscar ganó «Mad Max: Furia en la carretera»?",
+    "options": [
+      "Ocho",
+      "Cuatro",
+      "Tres",
+      "Seis"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "La película de George Miller (2015) logró seis estatuillas técnicas, entre ellas montaje, vestuario y diseño de producción, pero perdió el Óscar a la mejor película ante «Spotlight».",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-debuto-james-bond-casino",
+    "text": "¿Quién debutó como James Bond en «Casino Royale» (2006)?",
+    "options": [
+      "Timothy Dalton",
+      "Roger Moore",
+      "Daniel Craig",
+      "Pierce Brosnan"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Daniel Craig inició su etapa como 007 con «Casino Royale» (2006), dirigida por Martin Campbell, que reinició la saga con un Bond más físico y vulnerable.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-filme-ridley-scott-gano",
+    "text": "¿Qué filme de Ridley Scott ganó el Óscar a mejor película?",
+    "options": [
+      "Troya",
+      "Gladiator",
+      "Spartacus",
+      "Braveheart"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "«Gladiator» (2000), con Russell Crowe como el general Máximo, ganó cinco Óscar, incluidos mejor película y mejor actor, y relanzó el cine de romanos.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-velocidad-minima-debe-mantener",
+    "text": "¿Qué velocidad mínima debe mantener el autobús de «Speed»?",
+    "options": [
+      "70 millas por hora",
+      "50 millas por hora",
+      "90 millas por hora",
+      "30 millas por hora"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "«Speed» (1994), de Jan de Bont, plantea una bomba que estalla si el autobús baja de 50 millas por hora (unos 80 km/h); la protagonizan Keanu Reeves y Sandra Bullock.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-dirigio-kill-bill-2003",
+    "text": "¿Quién dirigió «Kill Bill» (2003)?",
+    "options": [
+      "Robert Rodriguez",
+      "Quentin Tarantino",
+      "John Woo",
+      "Guy Ritchie"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Quentin Tarantino rindió homenaje al cine de artes marciales y de venganza en «Kill Bill» (2003), con Uma Thurman como La Novia, que busca vengarse de su antiguo jefe Bill.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-desierto-almeriense-fue-plato",
+    "text": "¿Qué desierto almeriense fue plató de muchos wésterns?",
+    "options": [
+      "Bardenas Reales",
+      "Cabo de Gata",
+      "Sierra de Gredos",
+      "Desierto de Tabernas"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "En el desierto de Tabernas (Almería) se rodaron wésterns de Sergio Leone como «La muerte tenía un precio» y «El bueno, el feo y el malo» (1966), entre otras muchas películas.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actor-interpreta-malamadre-celda",
+    "text": "¿Qué actor interpreta a Malamadre en «Celda 211»?",
+    "options": [
+      "Antonio de la Torre",
+      "Raúl Arévalo",
+      "Luis Tosar",
+      "Javier Gutiérrez"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Luis Tosar da vida al peligroso Malamadre en el thriller carcelario de Daniel Monzón, que logró ocho premios Goya en 2010, incluidos mejor película, director y actor.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-pais-ambienta-the-raid",
+    "text": "¿En qué país se ambienta «The Raid» (2011)?",
+    "options": [
+      "Malasia",
+      "Filipinas",
+      "Tailandia",
+      "Indonesia"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "«The Raid» (2011), del galés Gareth Evans, usa el pencak silat, arte marcial indonesio, en un edificio de Yakarta tomado por criminales; es una referencia del cine de acción moderno.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actor-interpreta-ip-man",
+    "text": "¿Qué actor interpreta a Ip Man en la saga de 2008?",
+    "options": [
+      "Sammo Hung",
+      "Jackie Chan",
+      "Jet Li",
+      "Donnie Yen"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Donnie Yen da vida al maestro de wing chun Ip Man en la saga iniciada en 2008 por Wilson Yip; el personaje real fue maestro de Bruce Lee.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actor-todo-gas-murio",
+    "text": "¿Qué actor de «A todo gas» murió en un accidente en 2013?",
+    "options": [
+      "Dwayne Johnson",
+      "Paul Walker",
+      "Jason Statham",
+      "Vin Diesel"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Paul Walker, que interpretaba a Brian O'Conner en «A todo gas» (Fast & Furious), falleció en 2013 en un accidente de tráfico, y «Furious 7» (2015) le rindió homenaje.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-compuso-musica-tiburon",
+    "text": "¿Quién compuso la música de «Tiburón»?",
+    "options": [
+      "Ennio Morricone",
+      "John Williams",
+      "Danny Elfman",
+      "Hans Zimmer"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "John Williams creó el tema de dos notas que anuncia al tiburón en «Tiburón» (1975) y ganó por ello el Óscar a la mejor banda sonora original.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-oscar-gano-silencio-corderos",
+    "text": "¿Cuántos Óscar ganó «El silencio de los corderos»?",
+    "options": [
+      "Ocho",
+      "Tres",
+      "Siete",
+      "Cinco"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Ganó película, director (Jonathan Demme), actor (Anthony Hopkins), actriz (Jodie Foster) y guion adaptado: solo la tercera cinta en lograr esos cinco premios principales.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actriz-debuto-noche-halloween",
+    "text": "¿Qué actriz debutó en «La noche de Halloween» (1978)?",
+    "options": [
+      "Jodie Foster",
+      "Jamie Lee Curtis",
+      "Sigourney Weaver",
+      "Neve Campbell"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Jamie Lee Curtis interpretó a Laurie Strode, perseguida por Michael Myers en Haddonfield, en el clásico de John Carpenter, y después fue conocida como «reina del grito».",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-dirigio-scream-pesadilla-elm",
+    "text": "¿Quién dirigió «Scream» y «Pesadilla en Elm Street»?",
+    "options": [
+      "John Carpenter",
+      "Tobe Hooper",
+      "Wes Craven",
+      "George A. Romero"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Wes Craven dirigió «Pesadilla en Elm Street» (1984), que creó a Freddy Krueger, y «Scream» (1996), que reinventó el slasher con su tono autoconsciente.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-recaudo-proyecto-bruja-blair",
+    "text": "¿Cuánto recaudó «El proyecto de la bruja de Blair» (1999)?",
+    "options": [
+      "Unos 250 millones de dólares",
+      "Unos 50 millones de dólares",
+      "Unos 2.500 millones de dólares",
+      "Unos 25 millones de dólares"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "El falso documental de terror (1999) recaudó unos 248 millones de dólares en todo el mundo con un presupuesto ínfimo, cuya cifra exacta varía según la fuente.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-dirigio-nosferatu-1922",
+    "text": "¿Quién dirigió «Nosferatu» (1922)?",
+    "options": [
+      "Tod Browning",
+      "F. W. Murnau",
+      "Fritz Lang",
+      "Robert Wiene"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "F. W. Murnau rodó «Nosferatu, una sinfonía del horror» (1922), adaptación no autorizada de «Drácula», con Max Schreck como el conde Orlok.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-director-debuto-dejame-salir",
+    "text": "¿Qué director debutó con «Déjame salir» (2017)?",
+    "options": [
+      "Jordan Peele",
+      "James Wan",
+      "Robert Eggers",
+      "Ari Aster"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Jordan Peele debutó como director con «Déjame salir», terror social con Daniel Kaluuya, y ganó el Óscar al mejor guion original.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actriz-reportera-angela-vidal",
+    "text": "¿Qué actriz es la reportera Ángela Vidal en «[REC]»?",
+    "options": [
+      "Ana Torrent",
+      "Belén Rueda",
+      "Manuela Velasco",
+      "Maribel Verdú"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Manuela Velasco interpreta a la presentadora de televisión que graba un reportaje nocturno con bomberos en un edificio de Barcelona en «[REC]» (2007), de Balagueró y Plaza.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-dirigio-orfanato-2007",
+    "text": "¿Quién dirigió «El orfanato» (2007)?",
+    "options": [
+      "Nacho Vigalondo",
+      "J. A. Bayona",
+      "Paco Plaza",
+      "Jaume Balagueró"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Juan Antonio Bayona debutó con este drama de fantasmas protagonizado por Belén Rueda y producido por Guillermo del Toro, que logró siete premios Goya en 2008.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actriz-protagoniza-sustancia-2024",
+    "text": "¿Qué actriz protagoniza «La sustancia» (2024)?",
+    "options": [
+      "Demi Moore",
+      "Jamie Lee Curtis",
+      "Isabelle Huppert",
+      "Sigourney Weaver"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Demi Moore interpreta a Elisabeth Sparkle, estrella en declive, en el body horror de Coralie Fargeat, que ganó el Óscar al mejor maquillaje y peluquería.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-pelicula-dice-me-llames",
+    "text": "¿En qué película se dice «No me llames Shirley»?",
+    "options": [
+      "Top Secret",
+      "Los Blues Brothers",
+      "Aterriza como puedas",
+      "Agárralo como puedas"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "En «Aterriza como puedas» (1980), de Jim Abrahams y los hermanos Zucker, el doctor Rumack (Leslie Nielsen) responde con ese chiste cuando le dicen «hablo en serio».",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actor-interpreta-borat",
+    "text": "¿Qué actor interpreta a Borat?",
+    "options": [
+      "Ben Stiller",
+      "Seth Rogen",
+      "Will Ferrell",
+      "Sacha Baron Cohen"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Sacha Baron Cohen es el falso periodista kazajo Borat Sagdiyev en «Borat» (2006), una comedia de humor incorrecto en la que recorre Estados Unidos y retrata a sus habitantes.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-comedia-acaba-frase-nadie",
+    "text": "¿Qué comedia acaba con la frase «Nadie es perfecto»?",
+    "options": [
+      "El apartamento",
+      "Desayuno con diamantes",
+      "La tentación vive arriba",
+      "Con faldas y a lo loco"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "En «Con faldas y a lo loco» (1959), de Billy Wilder, Marilyn Monroe, Tony Curtis y Jack Lemmon protagonizan la comedia cuyo final, «Nadie es perfecto», es célebre.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-dirigio-campeones-2018",
+    "text": "¿Quién dirigió «Campeones» (2018)?",
+    "options": [
+      "Daniel Sánchez Arévalo",
+      "Álex de la Iglesia",
+      "Santiago Segura",
+      "Javier Fesser"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Javier Fesser dirigió «Campeones», comedia sobre un equipo de baloncesto de personas con discapacidad intelectual que ganó el Goya a la mejor película y al mejor actor revelación (Jesús Vidal).",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-dirigio-comedia-zombi-shaun",
+    "text": "¿Quién dirigió la comedia zombi «Shaun of the Dead»?",
+    "options": [
+      "Matthew Vaughn",
+      "Edgar Wright",
+      "Danny Boyle",
+      "Guy Ritchie"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Edgar Wright dirigió «Shaun of the Dead» (2004), con Simon Pegg y Nick Frost, primera entrega de la «Trilogía del Cornetto», que siguió con «Hot Fuzz» y «The World's End».",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actor-nota-gran-lebowski",
+    "text": "¿Qué actor es «el Nota» en «El gran Lebowski»?",
+    "options": [
+      "Jeff Bridges",
+      "Kevin Costner",
+      "Jack Nicholson",
+      "Dustin Hoffman"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Jeff Bridges es Jeffrey Lebowski, «el Nota», un vago amante de los White Russian y los bolos, en la comedia de los hermanos Coen de 1998.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actriz-pepa-comedia-almodovar",
+    "text": "¿Qué actriz es Pepa en la comedia de Almodóvar de 1988?",
+    "options": [
+      "Carmen Maura",
+      "Victoria Abril",
+      "Marisa Paredes",
+      "Penélope Cruz"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Carmen Maura es Pepa, una actriz de doblaje abandonada por su amante, en «Mujeres al borde de un ataque de nervios», nominada al Óscar a la mejor película de habla no inglesa.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actor-interpreta-austin-powers",
+    "text": "¿Qué actor interpreta a Austin Powers?",
+    "options": [
+      "Eddie Murphy",
+      "Mike Myers",
+      "Ben Stiller",
+      "Will Ferrell"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Mike Myers interpreta tanto al espía Austin Powers como al villano Dr. Maligno en la parodia de James Bond estrenada en 1997.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-gano-oscar-mejor-actriz",
+    "text": "¿Quién ganó el Óscar a mejor actriz en 2023?",
+    "options": [
+      "Michelle Yeoh",
+      "Cate Blanchett",
+      "Michelle Williams",
+      "Ana de Armas"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "medio",
+    "explanation": "Michelle Yeoh ganó el Óscar a la mejor actriz por «Todo a la vez en todas partes»; la película de los Daniels logró siete estatuillas, entre ellas mejor película y mejor dirección.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-compuso-tema-mision-imposible",
+    "text": "¿Quién compuso el tema de «Misión: Imposible»?",
+    "options": [
+      "Lalo Schifrin",
+      "Ennio Morricone",
+      "John Barry",
+      "Henry Mancini"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "El compositor argentino Lalo Schifrin escribió el famoso tema, en compás de 5/4, para la serie de 1966 que Brian De Palma llevó al cine en 1996.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actor-protagoniza-bullitt-1968",
+    "text": "¿Qué actor protagoniza «Bullitt» (1968)?",
+    "options": [
+      "Paul Newman",
+      "Clint Eastwood",
+      "Steve McQueen",
+      "Robert Redford"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "Steve McQueen es el detective Frank Bullitt, y su persecución en un Ford Mustang GT por San Francisco es una de las escenas de coches más célebres de la historia del cine.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-novela-inspira-jungla-cristal",
+    "text": "¿Qué novela inspira «La jungla de cristal»?",
+    "options": [
+      "First Blood",
+      "The Day of the Jackal",
+      "Nothing Lasts Forever",
+      "Presumed Innocent"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "«La jungla de cristal» adapta libremente «Nothing Lasts Forever», novela de Roderick Thorp publicada en 1979, cuyo protagonista es un policía retirado atrapado en un rascacielos.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-ano-estreno-primer-mad",
+    "text": "¿En qué año se estrenó el primer «Mad Max»?",
+    "options": [
+      "1977",
+      "1981",
+      "1979",
+      "1983"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "El primer «Mad Max» (1979), de George Miller y de bajo presupuesto australiano, lanzó a Mel Gibson; su secuela «El guerrero de la carretera» llegó en 1981.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-provincia-esta-cementerio-sad",
+    "text": "¿En qué provincia está el cementerio de Sad Hill?",
+    "options": [
+      "Teruel",
+      "Soria",
+      "Burgos",
+      "Almería"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "El cementerio circular de «El bueno, el feo y el malo» (1966) se levantó en el valle de Mirandilla, cerca de Santo Domingo de Silos (Burgos), con ayuda de soldados del Ejército español.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-ciudad-hizo-habana-muere",
+    "text": "¿Qué ciudad hizo de La Habana en «Muere otro día»?",
+    "options": [
+      "Málaga",
+      "Cádiz",
+      "Almería",
+      "Sevilla"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "En la película de James Bond de 2002 con Pierce Brosnan y Halle Berry, la playa de La Caleta, en Cádiz, sustituyó a Cuba, y otras calles gaditanas hicieron de La Habana.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-dirigio-deadpool-lobezno-2024",
+    "text": "¿Quién dirigió «Deadpool y Lobezno» (2024)?",
+    "options": [
+      "Ryan Reynolds",
+      "Shawn Levy",
+      "David Leitch",
+      "Tim Miller"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "Shawn Levy dirigió «Deadpool y Lobezno» (2024), con Ryan Reynolds y Hugh Jackman, que se convirtió en la película clasificada R (para adultos) más taquillera de la historia.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-dos-oscar-gano-exorcista",
+    "text": "¿Qué dos Óscar ganó «El exorcista»?",
+    "options": [
+      "Guion adaptado y sonido",
+      "Actriz y maquillaje",
+      "Dirección y montaje",
+      "Música y fotografía"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "William Peter Blatty ganó el Óscar al mejor guion adaptado de su propia novela y la película obtuvo el de sonido; fue la primera de terror nominada a mejor película.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-numero-habitacion-maldita-resplandor",
+    "text": "¿Qué número tiene la habitación maldita de «El resplandor»?",
+    "options": [
+      "237",
+      "327",
+      "217",
+      "273"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "En la película de Kubrick (1980) la habitación embrujada del hotel Overlook es la 237; en la novela de Stephen King era la 217.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-asesina-primera-viernes-13",
+    "text": "¿Quién es la asesina de la primera «Viernes 13» (1980)?",
+    "options": [
+      "Steve Christy",
+      "Alice Hardy",
+      "Pamela Voorhees",
+      "Jason Voorhees"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "En «Viernes 13» (1980), de Sean S. Cunningham, la asesina es Pamela Voorhees, madre de Jason; este solo aparece como amenaza al final y no mata hasta la secuela.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actriz-interpreta-angela-tesis",
+    "text": "¿Qué actriz interpreta a Ángela en «Tesis» (1996)?",
+    "options": [
+      "Penélope Cruz",
+      "Maribel Verdú",
+      "Ana Torrent",
+      "Belén Rueda"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "Ana Torrent, la niña de «El espíritu de la colmena», interpreta a la estudiante de Imagen que investiga el cine snuff en «Tesis», el debut de Amenábar.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-titula-remake-estadounidense-rec",
+    "text": "¿Cómo se titula el remake estadounidense de «[REC]»?",
+    "options": [
+      "The Ring",
+      "Cloverfield",
+      "Quarantine",
+      "Apollo 18"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "«Quarantine» (2008), de John Erick Dowdle, adaptó casi plano a plano la película de Balagueró y Plaza para el público estadounidense.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-pelicula-tom-cruise-refilma",
+    "text": "¿Qué película de Tom Cruise refilma «Abre los ojos»?",
+    "options": [
+      "Vanilla Sky",
+      "Oblivion",
+      "Eyes Wide Shut",
+      "Minority Report"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "Cameron Crowe dirigió «Vanilla Sky» (2001), con Tom Cruise y Penélope Cruz repitiendo su papel, adaptación de «Abre los ojos» (1997), de Alejandro Amenábar.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-dirigio-puede-matar-nino",
+    "text": "¿Quién dirigió «¿Quién puede matar a un niño?» (1976)?",
+    "options": [
+      "Amando de Ossorio",
+      "Juan Piquer Simón",
+      "Narciso Ibáñez Serrador",
+      "Jesús Franco"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "Narciso Ibáñez Serrador, creador de «Historias para no dormir», dirigió este clásico del terror español sobre unos niños que atacan a los adultos de una isla.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actor-italiano-protagoniza-verdugo",
+    "text": "¿Qué actor italiano protagoniza «El verdugo» (1963)?",
+    "options": [
+      "Nino Manfredi",
+      "Marcello Mastroianni",
+      "Vittorio Gassman",
+      "Ugo Tognazzi"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "Nino Manfredi encarna a José Luis, empleado de pompas fúnebres que acepta ser verdugo para conseguir un piso, en la sátira de Berlanga sobre la pena de muerte.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-pelicula-record-guinness-remakes",
+    "text": "¿Qué película tiene el récord Guinness de más remakes?",
+    "options": [
+      "Tres hombres y un bebé",
+      "La cena de los idiotas",
+      "Perfetti sconosciuti",
+      "Bienvenidos al Norte"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "La comedia italiana de Paolo Genovese (2016) fue versionada en más de veinte países, entre ellos España con «Perfectos desconocidos» (2017), de Álex de la Iglesia.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-pelicula-alex-iglesia-trata",
+    "text": "¿Qué película de Álex de la Iglesia trata de brujas?",
+    "options": [
+      "Los crímenes de Oxford",
+      "La chispa de la vida",
+      "Las brujas de Zugarramurdi",
+      "Balada triste de trompeta"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "«Las brujas de Zugarramurdi» (2013), con Hugo Silva, Mario Casas y Carmen Maura, mezcla comedia y terror a partir del pueblo navarro vinculado a la caza de brujas.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-papeles-hace-peter-sellers",
+    "text": "¿Cuántos papeles hace Peter Sellers en «Teléfono rojo»?",
+    "options": [
+      "Cuatro",
+      "Tres",
+      "Cinco",
+      "Dos"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "difícil",
+    "explanation": "En la comedia bélica de Stanley Kubrick (1964), Peter Sellers interpreta al capitán Mandrake, al presidente Muffley y al doctor Strangelove.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-interpreta-conde-orlok-nosferatu",
+    "text": "¿Quién interpreta al conde Orlok en «Nosferatu» (1922)?",
+    "options": [
+      "Conrad Veidt",
+      "Bela Lugosi",
+      "Lon Chaney",
+      "Max Schreck"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "muy difícil",
+    "explanation": "Max Schreck encarnó al vampiro Orlok en el clásico de Murnau; al no tener los derechos de «Drácula», la viuda de Bram Stoker demandó y se ordenó destruir las copias.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-artista-suizo-diseno-monstruo",
+    "text": "¿Qué artista suizo diseñó al monstruo de «Alien»?",
+    "options": [
+      "Chris Foss",
+      "Ron Cobb",
+      "Moebius",
+      "H. R. Giger"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "muy difícil",
+    "explanation": "El artista suizo H. R. Giger diseñó el xenomorfo de «Alien» (1979) y compartió el Óscar a los mejores efectos visuales de la película.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-dirigio-suspiria-1977",
+    "text": "¿Quién dirigió «Suspiria» (1977)?",
+    "options": [
+      "Dario Argento",
+      "Lucio Fulci",
+      "Mario Bava",
+      "Ruggero Deodato"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "muy difícil",
+    "explanation": "Dario Argento firmó «Suspiria» (1977), terror sobrenatural ambientado en una academia de ballet en Friburgo, célebre por su paleta de colores saturados y la música de Goblin.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-fue-leatherface-matanza-texas",
+    "text": "¿Quién fue Leatherface en «La matanza de Texas» (1974)?",
+    "options": [
+      "Gunnar Hansen",
+      "Kane Hodder",
+      "Robert Englund",
+      "Tobin Bell"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "muy difícil",
+    "explanation": "Gunnar Hansen, escritor nacido en Islandia, encarnó a Leatherface en la película de Tobe Hooper de 1974, rodada en Texas con muy pocos medios.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actor-cura-dia-bestia",
+    "text": "¿Qué actor es el cura de «El día de la bestia»?",
+    "options": [
+      "Santiago Segura",
+      "Luis Ciges",
+      "Álex Angulo",
+      "Armando De Razza"
+    ],
+    "correctIndex": 2,
+    "category": "Cine y televisión",
+    "difficulty": "muy difícil",
+    "explanation": "Álex Angulo es el sacerdote vasco Ángel Berriartúa, que invoca al diablo para frustrar el nacimiento del Anticristo junto a Santiago Segura y Armando De Razza.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-dirigio-hard-boiled-1992",
+    "text": "¿Quién dirigió «Hard Boiled» (1992), con Chow Yun-fat?",
+    "options": [
+      "Wong Kar-wai",
+      "John Woo",
+      "Ringo Lam",
+      "Tsui Hark"
+    ],
+    "correctIndex": 1,
+    "category": "Cine y televisión",
+    "difficulty": "muy difícil",
+    "explanation": "John Woo dirigió «Hard Boiled» (1992), con Chow Yun-fat como el policía Tequila, un clásico del cine de acción de Hong Kong con tiroteos coreografiados.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actor-fue-bond-solo",
+    "text": "¿Qué actor fue Bond solo una vez en la saga oficial?",
+    "options": [
+      "George Lazenby",
+      "David Niven",
+      "Timothy Dalton",
+      "Roger Moore"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "muy difícil",
+    "explanation": "George Lazenby sustituyó a Sean Connery en «Al servicio secreto de Su Majestad» (1969), su único Bond oficial; Connery regresó después en «Diamantes para la eternidad».",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-actriz-gano-oscar-misery",
+    "text": "¿Qué actriz ganó el Óscar por «Misery» (1990)?",
+    "options": [
+      "Kathy Bates",
+      "Anjelica Huston",
+      "Meryl Streep",
+      "Julia Roberts"
+    ],
+    "correctIndex": 0,
+    "category": "Cine y televisión",
+    "difficulty": "muy difícil",
+    "explanation": "Kathy Bates ganó el Óscar a la mejor actriz por la fan obsesiva Annie Wilkes en «Misery», adaptación de Stephen King dirigida por Rob Reiner.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  },
+  {
+    "id": "cine-pelicula-mel-brooks-parodia",
+    "text": "¿Qué película de Mel Brooks parodia el terror clásico?",
+    "options": [
+      "Los productores",
+      "La loca historia del mundo",
+      "Sillas de montar calientes",
+      "El jovencito Frankenstein"
+    ],
+    "correctIndex": 3,
+    "category": "Cine y televisión",
+    "difficulty": "muy difícil",
+    "explanation": "«El jovencito Frankenstein» (1974), de Mel Brooks, con Gene Wilder y Marty Feldman, parodia los clásicos de terror de Universal y se rodó en blanco y negro.",
+    "source": "cine_de_accion_terror_y_humor.json",
+    "createdAt": "2026-12-07T02:36:54Z",
+    "status": "active"
+  }
+]
