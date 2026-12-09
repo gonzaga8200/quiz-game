@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.35.1](https://github.com/gonzaga8200/quiz-game/compare/v0.35.0...v0.35.1) (2026-12-09)
+
+
+### Bug fixes
+
+* **privacy:** explain Google account data and let the policy be indexed ([#104](https://github.com/gonzaga8200/quiz-game/issues/104)) ([0ffb7e3](https://github.com/gonzaga8200/quiz-game/commit/0ffb7e336b947e3ab0a0151043c469ef823d99e4))
+
 ## [0.35.0](https://github.com/gonzaga8200/quiz-game/compare/v0.34.0...v0.35.0) (2026-12-08)
 
 
