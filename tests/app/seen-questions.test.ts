@@ -104,4 +104,24 @@ describe('cookie policy', () => {
       expect(page, key).toContain(key)
     }
   })
+
+  // Google's brand verification reads this page: it must be indexable and say what happens with
+  // the data of a Google account.
+  it('is not hidden from search engines', () => {
+    expect(readFileSync('app/pages/cookies.vue', 'utf8')).not.toContain('noindex')
+  })
+
+  it('says how Google account data is accessed, used, stored, shared and deleted', () => {
+    const page = readFileSync('app/pages/cookies.vue', 'utf8')
+    for (const heading of [
+      'Datos de tu cuenta de Google',
+      'A qué accedemos',
+      'Para qué los usamos',
+      'Dónde se guardan',
+      'Con quién se comparten',
+      'Cómo borrarlos',
+    ]) {
+      expect(page, heading).toContain(heading)
+    }
+  })
 })
