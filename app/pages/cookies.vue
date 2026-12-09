@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import { LEGAL } from '~/content/legal'
 
-// A legal page: useful to people, not something to rank. Links on it are still followed.
-useHead({ title: 'Cookies y privacidad', meta: [{ name: 'robots', content: 'noindex, follow' }] })
+// Left indexable on purpose: it is the privacy policy that Google's brand verification and the
+// App Store listing point to.
+useHead({ title: 'Cookies y privacidad' })
 useSeoMeta({
   description:
     'Qué cookies y almacenamiento local usan la web y la app de Contrarreloj, qué datos se publican en el ranking, cómo eliminar tu cuenta y cómo cambiar tu elección.',
@@ -215,6 +216,46 @@ const appStorage = [
       </p>
     </section>
 
+    <section aria-labelledby="google">
+      <h2 id="google">Datos de tu cuenta de Google</h2>
+      <p>
+        Esto es lo que hace Contrarreloj con los datos que recibe de Google cuando entras con tu
+        cuenta, en la web o en la app.
+      </p>
+      <ul>
+        <li>
+          <strong>A qué accedemos:</strong>
+          a tu nombre, tu correo electrónico, tu foto de perfil y un identificador de usuario. No
+          pedimos acceso a tu Gmail, tu Drive, tus contactos, tu calendario ni a ningún otro dato de
+          tu cuenta.
+        </li>
+        <li>
+          <strong>Para qué los usamos:</strong>
+          para identificarte, mantener tu sesión y mostrar tu nombre y tu foto junto a tus
+          puntuaciones en el ranking.
+        </li>
+        <li>
+          <strong>Dónde se guardan:</strong>
+          los datos de la cuenta, en Firebase Authentication. El nombre, la foto y el identificador
+          que acompañan a tus puntuaciones, en Firestore, en la región europea. El correo no se
+          guarda en el ranking.
+        </li>
+        <li>
+          <strong>Con quién se comparten:</strong>
+          no los vendemos, no los cedemos a terceros y no los usamos para publicidad. Google los
+          aloja como proveedor de Firebase, y tu nombre y tu foto se ven públicamente en el ranking.
+        </li>
+        <li>
+          <strong>Cómo borrarlos:</strong>
+          los conservamos mientras mantengas tu cuenta. Para eliminarlos, sigue los pasos de «Datos
+          que se publican en el ranking». También puedes retirar el acceso de Contrarreloj desde las
+          <a href="https://myaccount.google.com/connections" rel="noopener">
+            conexiones de tu cuenta de Google</a
+          >.
+        </li>
+      </ul>
+    </section>
+
     <section aria-labelledby="ranking">
       <h2 id="ranking">Datos que se publican en el ranking</h2>
       <p>
@@ -424,5 +465,9 @@ const appStorage = [
 .policy ul {
   margin: 0;
   padding-left: 1.25rem;
+}
+
+.policy li + li {
+  margin-top: 0.5rem;
 }
 </style>

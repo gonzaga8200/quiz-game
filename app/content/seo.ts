@@ -31,6 +31,6 @@ export const CATEGORY_PATHS: readonly string[] = CATEGORIES.map(
 /**
  * Pages worth indexing: the home, the question hub and one page per category. The game, the
  * competitive setup and the ranking are client-rendered (empty HTML for a crawler) and are
- * marked `noindex` in firebase.json; the cookie policy is `noindex` too.
+ * marked `noindex` in firebase.json. The legal pages are not listed: nothing to rank there.
  */
 export const SITEMAP_PATHS: readonly string[] = ['/', QUESTIONS_PATH, ...CATEGORY_PATHS]
